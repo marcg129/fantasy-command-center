@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T16:53:17.988344Z",
+  "generated_at": "2026-11-28T23:40:32.695738Z",
   "lookback_days": 7,
   "article_count": 30,
   "sources": [
@@ -21,10 +21,10 @@
   ],
   "articles": [
     {
-      "title": "Black Friday scorigami: Steelers-Broncos ends with final score that's never happened before in NFL history",
-      "summary": "The Broncos and Steelers combined to make NFL history on Black Friday",
-      "url": "https://www.cbssports.com/nfl/news/black-friday-scorigami-steelers-broncos-final-score-nfl-history/",
-      "published_at": "2026-11-28T16:03:49Z",
+      "title": "Texans' Blake Fisher accused of assaulting a woman in viral video",
+      "summary": "The team says it is gathering more information on the situation",
+      "url": "https://www.cbssports.com/nfl/news/texans-blake-fisher-accused-of-assaulting-a-woman-in-viral-video/",
+      "published_at": "2026-11-28T22:42:40Z",
       "source": "CBS Sports NFL",
       "source_confidence": 0.88,
       "category": "news",
@@ -33,10 +33,58 @@
       "confidence": 0.88
     },
     {
-      "title": "Week 12 NFL odds, lines, totals, spreads for every game, including 49ers-Seahawks, Browns-Raiders",
-      "summary": "A look at the latest Week 12 NFL odds, spreads, and totals for all 16 games, including Seahawks-49ers and Browns-Raiders on Sunday",
-      "url": "https://www.cbssports.com/betting/news/week-12-nfl-betting-lines-spreads-totals-odds/",
-      "published_at": "2026-11-28T15:48:58Z",
+      "title": "Tua Tagovailoa landing spots: Patriots among possible destinations after Falcons release QB",
+      "summary": "The veteran quarterback heads to waivers after appearing in just one game for Atlanta following an offseason deal to compete with Michael Penix Jr.",
+      "url": "https://www.cbssports.com/nfl/news/falcons-release-tua-tagovailoa-landing-spots/",
+      "published_at": "2026-11-28T19:32:01Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "news",
+      "impact": "neutral",
+      "score_adjustment": 0,
+      "confidence": 0.88
+    },
+    {
+      "title": "Steelers' Mason Rudolph appears to pick side in Aaron Rodgers-Mike McCarthy clash",
+      "summary": "Pittsburgh's new starting quarterback is defending the captain of the ship",
+      "url": "https://www.cbssports.com/nfl/news/steelers-mason-rudolph-appears-to-pick-side-aaron-rodgers-mike-mccarthy-clash/",
+      "published_at": "2026-11-28T19:03:46Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "role",
+      "impact": "positive",
+      "score_adjustment": 4,
+      "confidence": 0.88
+    },
+    {
+      "title": "Colston Loveland expected to avoid IR with sprained MCL, Bears reportedly consider TE week-to-week",
+      "summary": "The second-year tight end injured his knee early in Chicago's Thanksgiving win against Detroit",
+      "url": "https://www.cbssports.com/nfl/news/bears-te-colston-loveland-second-opinion-knee-injury-thanksgiving-win/",
+      "published_at": "2026-11-28T18:24:41Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "availability",
+      "impact": "negative",
+      "score_adjustment": -6,
+      "confidence": 0.88
+    },
+    {
+      "title": "Aaron Rodgers' NFL career may be over: Has bitter ending with Steelers tarnished QB's legacy?",
+      "summary": "No suitors emerged after the four-time MVP cleared waivers, with league sources indicating teams will only consider signing him in a dire emergency",
+      "url": "https://www.cbssports.com/nfl/news/aaron-rodgers-nfl-career-may-be-over-bitter-ending-steelers-tarnished-legacy/",
+      "published_at": "2026-11-28T17:53:10Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "news",
+      "impact": "neutral",
+      "score_adjustment": 0,
+      "confidence": 0.88
+    },
+    {
+      "title": "Black Friday scorigami: Steelers-Broncos ends with final score that's never happened before in NFL history",
+      "summary": "The Broncos and Steelers combined to make NFL history on Black Friday",
+      "url": "https://www.cbssports.com/nfl/news/black-friday-scorigami-steelers-broncos-final-score-nfl-history/",
+      "published_at": "2026-11-28T16:03:49Z",
       "source": "CBS Sports NFL",
       "source_confidence": 0.88,
       "category": "news",
@@ -105,18 +153,6 @@
       "confidence": 0.88
     },
     {
-      "title": "NFL Week 12 grades for Black Friday and Thanksgiving: Steelers ace post Aaron Rodgers test",
-      "summary": "Caleb Williams delivers late magic to Rome Odunze in a wild shootout, while Detroit's defense collapses and Jordan Love struggles without Christian Watson",
-      "url": "https://www.cbssports.com/nfl/news/nfl-week-12-grades-thanksgiving-bears-earn-b-packers-get-d/",
-      "published_at": "2026-11-27T22:58:05Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "news",
-      "impact": "neutral",
-      "score_adjustment": 0,
-      "confidence": 0.88
-    },
-    {
       "title": "Jaguars lose WR Parker Washington, RB Bhayshul Tuten to injury as playoffs draw near",
       "summary": "Jacksonville's top target is evaluated week-to-week with a shoulder issue, while leading rusher Bhayshul Tuten is also out",
       "url": "https://www.cbssports.com/nfl/news/jaguars-wr-parker-washington-out-week-12-considered-week-to-week-shoulder-injury-playoffs/",
@@ -150,18 +186,6 @@
       "category": "news",
       "impact": "neutral",
       "score_adjustment": 0,
-      "confidence": 0.88
-    },
-    {
-      "title": "Bears feared to lose another TE long-term as Colston Loveland looks for second opinion on knee injury",
-      "summary": "The second-year tight end ihurt his knee on Thanksgiving. as Chicago pushes for the NFC's top seed",
-      "url": "https://www.cbssports.com/nfl/news/bears-te-colston-loveland-second-opinion-knee-injury-thanksgiving-win/",
-      "published_at": "2026-11-27T19:15:33Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "injury",
-      "impact": "watch",
-      "score_adjustment": -3,
       "confidence": 0.88
     },
     {
@@ -349,30 +373,6 @@
       "summary": "SportsLine football expert Mike Tierney locks in his top parlays for Week 12 NFL games",
       "url": "https://www.cbssports.com/betting/news/nfl-odds-picks-predictions-broncos-seahawks-keys-to-parlays-involving-favorites-underdogs-in-week-12/",
       "published_at": "2026-11-27T13:00:30Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "news",
-      "impact": "neutral",
-      "score_adjustment": 0,
-      "confidence": 0.88
-    },
-    {
-      "title": "NFL Thanksgiving overreactions: Bears a shoo-in for NFC North title? Should Joe Milton be a full-time QB1?",
-      "summary": "Plus, is Jahmyr Gibbs truly an MVP candidate?",
-      "url": "https://www.cbssports.com/nfl/news/nfl-thanksgiving-overreactions-bears-a-shoo-in-nfc-north-title-joe-milton-full-time-qb1/",
-      "published_at": "2026-11-27T05:07:38Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "news",
-      "impact": "neutral",
-      "score_adjustment": 0,
-      "confidence": 0.88
-    },
-    {
-      "title": "NFL Week 12 picks: Our experts face off on Broncos at Steelers, Seahawks at 49ers and more",
-      "summary": "CBS Sports writers Jordan Dajani and Jared Dubin predict this weekend's top games",
-      "url": "https://www.cbssports.com/nfl/news/nfl-week-12-picks-our-experts-face-off-on-bears-at-lions-chiefs-at-bills-and-more/",
-      "published_at": "2026-11-27T03:39:29Z",
       "source": "CBS Sports NFL",
       "source_confidence": 0.88,
       "category": "news",
