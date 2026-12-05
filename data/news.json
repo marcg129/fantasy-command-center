@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T02:26:35.331871Z",
+  "generated_at": "2026-12-05T13:20:35.358698Z",
   "lookback_days": 7,
   "article_count": 28,
   "sources": [
@@ -20,6 +20,30 @@
     }
   ],
   "articles": [
+    {
+      "title": "Week 13 underrated games: 3 under-the-radar games with playoff implications on the line",
+      "summary": "A look at three games to keep up with this weekend",
+      "url": "https://www.cbssports.com/nfl/news/week-13-underrated-games-playoff-implications-49ers-giants-steelers-texans/",
+      "published_at": "2026-12-05T13:02:49Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "news",
+      "impact": "neutral",
+      "score_adjustment": 0,
+      "confidence": 0.88
+    },
+    {
+      "title": "NFL Week 13 injury report: 49ers' Deebo Samuel out, Jaguars missing key pieces on offense",
+      "summary": "Get the latest Week 13 injury updates on Brock Purdy, Joe Burrow, Will Anderson Jr., the banged-up Giants and other notable NFL players",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-13-injury-report-49ers-deebo-samuel-out-jaguars-missing-key-pieces/",
+      "published_at": "2026-12-05T01:36:44Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "injury",
+      "impact": "watch",
+      "score_adjustment": -3,
+      "confidence": 0.88
+    },
     {
       "title": "Joe Burrow injury update: QB left practice early, but Bengals still 'feel good' about his chances of playing",
       "summary": "The Bengals operated with an abundance of caution after the team's transition to practicing outdoors to indoors.",
@@ -325,30 +349,6 @@
       "summary": "Week 13 features several crucial matchups, none more important than Steelers-Texans",
       "url": "https://www.cbssports.com/nfl/news/important-week-13-nfl-matchups-playoff-picture-texans-rams/",
       "published_at": "2026-12-03T14:30:58Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "news",
-      "impact": "neutral",
-      "score_adjustment": 0,
-      "confidence": 0.88
-    },
-    {
-      "title": "NFL Week 13 picks: Our experts face off on Chiefs vs. Rams, Jaguars vs. Browns, 49ers vs. Giants, and more",
-      "summary": "CBS Sports writers Jordan Dajani and Jared Dubin predict this weekend's top games",
-      "url": "https://www.cbssports.com/nfl/news/nfl-week-13-picks-experts-chiefs-rams-jaguars-browns-49ers-giants/",
-      "published_at": "2026-12-03T13:43:55Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "news",
-      "impact": "neutral",
-      "score_adjustment": 0,
-      "confidence": 0.88
-    },
-    {
-      "title": "It wouldn't shock me if ... for NFL Week 13: Sam Darnold bounces back in big way vs. Cowboys",
-      "summary": "Our five bold calls for Week 13 include more struggles for Chiefs' kicking game and a sluggish showing from Joe Burrow",
-      "url": "https://www.cbssports.com/nfl/news/it-wouldnt-shock-me-if-nfl-week-13-sam-darnold-bounces-back/",
-      "published_at": "2026-12-03T13:00:35Z",
       "source": "CBS Sports NFL",
       "source_confidence": 0.88,
       "category": "news",
