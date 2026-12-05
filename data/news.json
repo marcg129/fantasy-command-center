@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T19:03:41.053108Z",
+  "generated_at": "2026-12-05T02:26:35.331871Z",
   "lookback_days": 7,
   "article_count": 28,
   "sources": [
@@ -20,6 +20,30 @@
     }
   ],
   "articles": [
+    {
+      "title": "Joe Burrow injury update: QB left practice early, but Bengals still 'feel good' about his chances of playing",
+      "summary": "The Bengals operated with an abundance of caution after the team's transition to practicing outdoors to indoors.",
+      "url": "https://www.cbssports.com/nfl/news/joe-burrow-injury-update-qb-left-practice-early-bengals-feel-good-chances-playing/",
+      "published_at": "2026-12-04T22:39:01Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "injury",
+      "impact": "watch",
+      "score_adjustment": -3,
+      "confidence": 0.88
+    },
+    {
+      "title": "Drew Lock is out for the season, giving Sam Darnold a crucial Seahawks opportunity",
+      "summary": "With Drew Lock headed for season-ending elbow surgery, Sam Darnold gets an important opportunity against a vulnerable Cowboys defense",
+      "url": "https://www.cbssports.com/nfl/news/drew-lock-injury-out-for-season-sam-darnold-seahawks-qb/",
+      "published_at": "2026-12-04T20:15:49Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "availability",
+      "impact": "negative",
+      "score_adjustment": -10,
+      "confidence": 0.88
+    },
     {
       "title": "NFLPA and NFL announce independent review of Jalen Hurts' blood clot diagnosis and treatment",
       "summary": "Hurts played in the Eagles' Week 5 game against the Jaguars despite having been diagnosed with a blood clot",
@@ -162,18 +186,6 @@
       "category": "injury",
       "impact": "watch",
       "score_adjustment": -3,
-      "confidence": 0.88
-    },
-    {
-      "title": "Use FanDuel promo code to get $200 bonus bets by targeting Chiefs-Rams picks, NFL Thursday Night Football",
-      "summary": "Sign up and bet with the latest FanDuel promo code on Thursday to get your bonus bets",
-      "url": "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-200-bonus-bets-chiefs-rams-picks-nfl-thursday-night-football/",
-      "published_at": "2026-12-04T00:24:16Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "news",
-      "impact": "neutral",
-      "score_adjustment": 0,
       "confidence": 0.88
     },
     {
@@ -337,18 +349,6 @@
       "summary": "Our five bold calls for Week 13 include more struggles for Chiefs' kicking game and a sluggish showing from Joe Burrow",
       "url": "https://www.cbssports.com/nfl/news/it-wouldnt-shock-me-if-nfl-week-13-sam-darnold-bounces-back/",
       "published_at": "2026-12-03T13:00:35Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "news",
-      "impact": "neutral",
-      "score_adjustment": 0,
-      "confidence": 0.88
-    },
-    {
-      "title": "2026 NFL MVP chase: Jahmyr Gibbs looking to make history in more ways than one",
-      "summary": "Gibbs has a chance to have an historic season that could disrupt the MVP norm",
-      "url": "https://www.cbssports.com/nfl/news/2026-nfl-mvp-chase-jahmyr-gibbs-looking-to-make-history-in-more-ways-than-one/",
-      "published_at": "2026-12-03T12:15:27Z",
       "source": "CBS Sports NFL",
       "source_confidence": 0.88,
       "category": "news",
