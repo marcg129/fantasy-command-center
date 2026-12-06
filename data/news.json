@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-05T21:53:58.967381Z",
+  "generated_at": "2026-12-06T03:15:01.823108Z",
   "lookback_days": 7,
-  "article_count": 29,
+  "article_count": 30,
   "sources": [
     {
       "source": "CBS Sports NFL",
@@ -20,6 +20,18 @@
     }
   ],
   "articles": [
+    {
+      "title": "NFL fines Saints QB Tyler Shough for delaying game after he suffered injury vs. Bengals",
+      "summary": "Shough hurt his shoulder in Week 12, and the NFL claims he took a knee to delay the game instead of leaving the field",
+      "url": "https://www.cbssports.com/nfl/news/nfl-fines-saints-qb-tyler-shough-delaying-game-injury-bengals/",
+      "published_at": "2026-12-05T21:29:00Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "injury",
+      "impact": "watch",
+      "score_adjustment": -3,
+      "confidence": 0.88
+    },
     {
       "title": "Seahawks RB Jadarian Price suffers season-ending injury in practice, per report",
       "summary": "Price was drafted No. 32 overall in April's draft",
@@ -49,18 +61,6 @@
       "summary": "Purdy's wife is expected to give birth soon, which is why he stayed behind",
       "url": "https://www.cbssports.com/nfl/news/is-brock-purdy-playing-vs-giants-49ers-qb-game-status-update/",
       "published_at": "2026-12-05T17:39:06Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "news",
-      "impact": "neutral",
-      "score_adjustment": 0,
-      "confidence": 0.88
-    },
-    {
-      "title": "Week 13 NFL odds, lines, totals, spreads for every game, including Browns-Bengals, Jaguars-Bears, 49ers-Giants",
-      "summary": "See the latest Week 13 NFL odds, spreads, moneylines and totals for every game, including Browns-Bengals, Steelers-Texans and Seahawks-Cowboys.",
-      "url": "https://www.cbssports.com/betting/news/week-13-nfl-betting-lines-odds-spreads-totals/",
-      "published_at": "2026-12-05T17:12:37Z",
       "source": "CBS Sports NFL",
       "source_confidence": 0.88,
       "category": "news",
@@ -361,6 +361,18 @@
       "summary": "Los Angeles puts its five-game winning streak on the line as Kenneth Walker III returns to boost Mahomes and a Kansas City offense",
       "url": "https://www.cbssports.com/nfl/news/rams-vs-chiefs-prediction-how-to-watch-tnf/",
       "published_at": "2026-12-03T22:55:23Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "news",
+      "impact": "neutral",
+      "score_adjustment": 0,
+      "confidence": 0.88
+    },
+    {
+      "title": "Broncos extend cornerback Ja'Quan McMillian on 4-year, $52 million deal, locking in top three CBs through 2029",
+      "summary": "McMillian is the second highest-paid nickel in the NFL",
+      "url": "https://www.cbssports.com/nfl/news/broncos-extend-cornerback-jaquan-mcmillian-4-year-52-million-top-three-cbs-through-2029/",
+      "published_at": "2026-12-03T21:30:49Z",
       "source": "CBS Sports NFL",
       "source_confidence": 0.88,
       "category": "news",
