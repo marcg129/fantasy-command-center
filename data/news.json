@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-06T03:15:01.823108Z",
+  "generated_at": "2026-12-06T13:30:01.941227Z",
   "lookback_days": 7,
-  "article_count": 30,
+  "article_count": 29,
   "sources": [
     {
       "source": "CBS Sports NFL",
@@ -20,6 +20,42 @@
     }
   ],
   "articles": [
+    {
+      "title": "Jaguars vs. Bears odds, picks: Use best Kalshi promo code CBSSPORTS55 for $55 bonus for NFL Week 13 matchup",
+      "summary": "Here's a look at the top trading markets available at Kalshi as the Bears host the Jaguars as part of NFL Week 13 on Sunday",
+      "url": "https://www.cbssports.com/prediction/news/jaguars-vs-bears-odds-picks-use-best-kalshi-promo-code-cbssports55-for-55-bonus-for-nfl-week-13-matchup/",
+      "published_at": "2026-12-06T11:45:36Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "news",
+      "impact": "neutral",
+      "score_adjustment": 0,
+      "confidence": 0.88
+    },
+    {
+      "title": "Lions vs. Falcons odds, picks: Use best Kalshi promo code CBSSPORTS55 for $55 bonus for Sunday in NFL Week 13",
+      "summary": "Here's a closer look at the top trading markets available at Kalshi for Detroit vs. Atlanta as part of NFL Week 13 on Sunday",
+      "url": "https://www.cbssports.com/prediction/news/lions-vs-falcons-odds-picks-use-best-kalshi-promo-code-cbssports55-for-55-bonus-for-sunday-in-nfl-week-13/",
+      "published_at": "2026-12-06T11:00:46Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "news",
+      "impact": "neutral",
+      "score_adjustment": 0,
+      "confidence": 0.88
+    },
+    {
+      "title": "Prisco's Week 13 NFL picks: Bears edge Jaguars in thriller, Commanders win close one vs. Titans",
+      "summary": "Pete Prisco reveals all of his Week 13 picks, including the Steelers to edge the Texans",
+      "url": "https://www.cbssports.com/nfl/news/priscos-week-13-nfl-picks-chiefs-top-rams-on-tnf-bears-over-jaguars-in-thriller/",
+      "published_at": "2026-12-06T10:00:54Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "news",
+      "impact": "neutral",
+      "score_adjustment": 0,
+      "confidence": 0.88
+    },
     {
       "title": "NFL fines Saints QB Tyler Shough for delaying game after he suffered injury vs. Bengals",
       "summary": "Shough hurt his shoulder in Week 12, and the NFL claims he took a knee to delay the game instead of leaving the field",
@@ -325,54 +361,6 @@
       "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades when making prediction on Week 13 Thursday Night Football",
       "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-earn-55-bonus-for-chiefs-vs-rams-thursday-night-football-nfl-week-13/",
       "published_at": "2026-12-04T00:02:47Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "news",
-      "impact": "neutral",
-      "score_adjustment": 0,
-      "confidence": 0.88
-    },
-    {
-      "title": "Chiefs vs. Rams first touchdown scorer picks, TD predictions for NFL Week 13 Thursday Night Football",
-      "summary": "Here's a look at first touchdown scorer prediction markets available at Kalshi for Chiefs vs. Rams NFL Week 13 on Thursday Night Football",
-      "url": "https://www.cbssports.com/prediction/news/chiefs-vs-rams-first-touchdown-scorer-picks-td-predictions-nfl-week-13-thursday-night-football/",
-      "published_at": "2026-12-04T00:00:38Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "news",
-      "impact": "neutral",
-      "score_adjustment": 0,
-      "confidence": 0.88
-    },
-    {
-      "title": "Saints' Gayle Benson gives update on GM's job security: Why Mickey Loomis is under immense scrutiny",
-      "summary": "Loomis has given fans numerous reasons to be frustrated",
-      "url": "https://www.cbssports.com/nfl/news/saints-gayle-benson-provides-update-gm-mickey-loomis-job-security/",
-      "published_at": "2026-12-03T23:34:38Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "news",
-      "impact": "neutral",
-      "score_adjustment": 0,
-      "confidence": 0.88
-    },
-    {
-      "title": "Rams vs. Chiefs prediction: Can LA extend winning streak up against Patrick Mahomes, Kansas City?",
-      "summary": "Los Angeles puts its five-game winning streak on the line as Kenneth Walker III returns to boost Mahomes and a Kansas City offense",
-      "url": "https://www.cbssports.com/nfl/news/rams-vs-chiefs-prediction-how-to-watch-tnf/",
-      "published_at": "2026-12-03T22:55:23Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "news",
-      "impact": "neutral",
-      "score_adjustment": 0,
-      "confidence": 0.88
-    },
-    {
-      "title": "Broncos extend cornerback Ja'Quan McMillian on 4-year, $52 million deal, locking in top three CBs through 2029",
-      "summary": "McMillian is the second highest-paid nickel in the NFL",
-      "url": "https://www.cbssports.com/nfl/news/broncos-extend-cornerback-jaquan-mcmillian-4-year-52-million-top-three-cbs-through-2029/",
-      "published_at": "2026-12-03T21:30:49Z",
       "source": "CBS Sports NFL",
       "source_confidence": 0.88,
       "category": "news",
