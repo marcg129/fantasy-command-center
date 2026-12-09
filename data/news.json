@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T18:27:08.703918Z",
+  "generated_at": "2026-12-09T04:47:13.035174Z",
   "lookback_days": 7,
   "article_count": 28,
   "sources": [
@@ -20,6 +20,66 @@
     }
   ],
   "articles": [
+    {
+      "title": "Seahawks sign Joe Mixon to practice squad amid need for running back help, per report",
+      "summary": "Mixon has not played in the NFL since 2024 due to a degenerative foot issue",
+      "url": "https://www.cbssports.com/nfl/news/seahawks-sign-joe-mixon-practice-squad-report/",
+      "published_at": "2026-12-09T01:23:35Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "news",
+      "impact": "neutral",
+      "score_adjustment": 0,
+      "confidence": 0.88
+    },
+    {
+      "title": "Is the blueprint out on Buffalo? How Patriots handed Bills their only two losses of the season",
+      "summary": "New England has put together a secret sauce to beating Buffalo that no one else in the NFL has been able to replicate",
+      "url": "https://www.cbssports.com/nfl/news/is-the-blueprint-out-on-buffalo-how-patriots-handed-bills-their-only-two-losses-of-the-season/",
+      "published_at": "2026-12-08T22:54:35Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "news",
+      "impact": "neutral",
+      "score_adjustment": 0,
+      "confidence": 0.88
+    },
+    {
+      "title": "Bears release former second-round pick cornerback Tyrique Stevenson, per report",
+      "summary": "The move comes after Stevenson was benched in Sunday's win over Jacksonville",
+      "url": "https://www.cbssports.com/nfl/news/bears-release-former-second-round-pick-cornerback-tyrique-stevenson/",
+      "published_at": "2026-12-08T22:37:15Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "role",
+      "impact": "watch",
+      "score_adjustment": -2,
+      "confidence": 0.88
+    },
+    {
+      "title": "Eli Manning, Rob Gronkowski, Ben Roethlisberger among 25 players advancing in Pro Football Hall of Fame vote",
+      "summary": "The group will be reduced to 13 in the next step, the results of which will be announced in three weeks",
+      "url": "https://www.cbssports.com/nfl/news/25-players-advancing-pro-football-hall-of-fame-vote/",
+      "published_at": "2026-12-08T18:26:01Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "news",
+      "impact": "neutral",
+      "score_adjustment": 0,
+      "confidence": 0.88
+    },
+    {
+      "title": "Where Rams playoff chances stand entering NFL Week 14, according to Kalshi",
+      "summary": "Kalshi's trading prices suggest the Los Angeles Rams' playoff chances are continuing to diminish",
+      "url": "https://www.cbssports.com/prediction/news/where-rams-playoff-chances-stand-entering-nfl-week-14-according-to-kalshi/",
+      "published_at": "2026-12-08T18:23:04Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "news",
+      "impact": "neutral",
+      "score_adjustment": 0,
+      "confidence": 0.88
+    },
     {
       "title": "North Carolina's Bill Belichick stiff arms NFL speculation ahead of Tar Heels' Mayo Bowl date with Illinois",
       "summary": "Several pro teams have reportedly shown interest in the future NFL Hall of Famer",
@@ -294,66 +354,6 @@
       "category": "injury",
       "impact": "watch",
       "score_adjustment": -3,
-      "confidence": 0.88
-    },
-    {
-      "title": "Which NFL coaches will be fired this offseason? Predicting which teams will move on after 2026 season ends",
-      "summary": "As the end of the season nears, 'Black Monday' could bring plenty of change across the league.",
-      "url": "https://www.cbssports.com/nfl/news/which-nfl-coaches-fired-offseason-predicting-teams-move-after-2026-season/",
-      "published_at": "2026-12-07T20:14:28Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "news",
-      "impact": "neutral",
-      "score_adjustment": 0,
-      "confidence": 0.88
-    },
-    {
-      "title": "Will Chargers fire Jim Harbaugh? Why Mike McDaniel's ouster as OC might save coach's job during lost season",
-      "summary": "After Harbaugh fired McDaniel, all eyes are on his own job security",
-      "url": "https://www.cbssports.com/nfl/news/will-chargers-fire-jim-harbaugh-mike-mcdaniels-ouster-oc-save-coach-job-lost-season/",
-      "published_at": "2026-12-07T19:31:59Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "news",
-      "impact": "neutral",
-      "score_adjustment": 0,
-      "confidence": 0.88
-    },
-    {
-      "title": "Giants' Malik Nabers explains sideline outburst directed at J.J. McCarthy, teammate downplays incident",
-      "summary": "The Giants' star receiver was captured demanding the ball during Sunday's loss, but McCarthy defended Nabers as an \"ultimate competitor\" whose intentions were pure",
-      "url": "https://www.cbssports.com/nfl/news/malik-nabers-j-j-mccarthy-sideline-outburst-giants-qb/",
-      "published_at": "2026-12-07T18:36:33Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "news",
-      "impact": "neutral",
-      "score_adjustment": 0,
-      "confidence": 0.88
-    },
-    {
-      "title": "Where Browns playoff chances stand entering NFL Week 14, according to Kalshi",
-      "summary": "Kalshi's trading prices suggest the Cleveland Browns' playoff chances are surging after a huge win over the Bengals",
-      "url": "https://www.cbssports.com/prediction/news/where-browns-playoff-chances-stand-entering-nfl-week-14-according-to-kalshi/",
-      "published_at": "2026-12-07T18:08:40Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "news",
-      "impact": "neutral",
-      "score_adjustment": 0,
-      "confidence": 0.88
-    },
-    {
-      "title": "Where Texans playoff chances stand entering NFL Week 14, according to Kalshi",
-      "summary": "Kalshi's trading prices suggest the Houston Texans' playoff chances are remote after their primetime loss in Pittsburgh",
-      "url": "https://www.cbssports.com/prediction/news/where-texans-playoff-chances-stand-entering-nfl-week-14-according-to-kalshi/",
-      "published_at": "2026-12-07T18:06:50Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "news",
-      "impact": "neutral",
-      "score_adjustment": 0,
       "confidence": 0.88
     }
   ]
