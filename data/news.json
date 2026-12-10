@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-09T20:59:06.960458Z",
+  "generated_at": "2026-12-10T10:24:23.511228Z",
   "lookback_days": 7,
-  "article_count": 30,
+  "article_count": 31,
   "sources": [
     {
       "source": "CBS Sports NFL",
@@ -20,6 +20,54 @@
     }
   ],
   "articles": [
+    {
+      "title": "NFL Week 14 picks, score predictions: Packers shock Bills, Vikings destroy Pats, 49ers clinch NFC West",
+      "summary": "Here's your weekly dose of John Breech's NFL picks",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-14-picks-score-predictions-packers-bills-vikings-pats-49ers/",
+      "published_at": "2026-12-10T04:17:30Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "news",
+      "impact": "neutral",
+      "score_adjustment": 0,
+      "confidence": 0.88
+    },
+    {
+      "title": "NFL banishes former fourth-round draft pick Perrion Winfrey for at least one year",
+      "summary": "The suspension occurred back in October",
+      "url": "https://www.cbssports.com/nfl/news/nfl-banishes-former-fourth-round-draft-pick-perrion-winfrey-for-one-year/",
+      "published_at": "2026-12-10T01:09:47Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "news",
+      "impact": "neutral",
+      "score_adjustment": 0,
+      "confidence": 0.88
+    },
+    {
+      "title": "NFL Week 14 injuries: Updates on Jahmyr Gibbs, Joe Burrow, Cam Skattebo, Carnell Tate, more",
+      "summary": "A complete rundown of every team's current injury situation",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-14-injuries-update-on-jahmyr-gibbs-joe-burrow-cam-skattebo-more/",
+      "published_at": "2026-12-10T00:43:20Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "injury",
+      "impact": "watch",
+      "score_adjustment": -3,
+      "confidence": 0.88
+    },
+    {
+      "title": "Tyreek Hill suspended by NFL for rest of 2026 season for violating personal conduct policy",
+      "summary": "Hill can sign with someone, but he cannot participate in any team activity until after the conclusion of the postseason",
+      "url": "https://www.cbssports.com/nfl/news/tyreek-hill-suspended-nfl-for-2026-season-violating-personal-conduct-policy/",
+      "published_at": "2026-12-09T21:38:48Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "availability",
+      "impact": "negative",
+      "score_adjustment": -10,
+      "confidence": 0.88
+    },
     {
       "title": "Week 14 clinch scenarios for NFL playoffs: How two teams can punch their postseason ticket",
       "summary": "Our first official playoff clinches could happen this week, but it's not as easy as simply winning one game.",
@@ -97,18 +145,6 @@
       "summary": "Here are the 14 teams projected to make the NFL playoffs this year",
       "url": "https://www.cbssports.com/nfl/news/predicting-2026-nfl-playoff-field-week-14-steelers/",
       "published_at": "2026-12-09T17:26:00Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "news",
-      "impact": "neutral",
-      "score_adjustment": 0,
-      "confidence": 0.88
-    },
-    {
-      "title": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for West Virginia-Pittsburgh, college basketball, NHL",
-      "summary": "Use the latest MGM promo code CBSSPORTS to get $1,500 in bonus bets if your first bet loses for college basketball, NFL betting on Wednesday",
-      "url": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-west-virginia-pittsburgh-college-basketball-nhl/",
-      "published_at": "2026-12-09T17:08:40Z",
       "source": "CBS Sports NFL",
       "source_confidence": 0.88,
       "category": "news",
@@ -321,18 +357,6 @@
       "confidence": 0.88
     },
     {
-      "title": "Week 14 picks, score predictions: Packers shock Bills, Vikings destroy Pats, 49ers clinch NFC West",
-      "summary": "Here's your weekly dose of John Breech's NFL picks",
-      "url": "https://www.cbssports.com/nfl/news/nfl-week-14-picks-score-predictions-packers-bills-vikings-pats-49ers/",
-      "published_at": "2026-12-08T15:23:53Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "news",
-      "impact": "neutral",
-      "score_adjustment": 0,
-      "confidence": 0.88
-    },
-    {
       "title": "NFL playoff picture: Ranking NFC wild card contenders with Packers, Rams, Seahawks in tie",
       "summary": "Which teams in the NFC wild card race are on pace to qualify for the postseason through the side door?",
       "url": "https://www.cbssports.com/nfl/news/nfl-playoff-picture-ranking-nfc-wild-card-contenders-packers-rams-seahawks/",
@@ -361,18 +385,6 @@
       "summary": "The Cowboys' 36-10 loss to the Seahawks was the largest of Schottenheimer's tenure",
       "url": "https://www.cbssports.com/nfl/news/jerry-jones-wont-fire-brian-schottenheimer-cowboys-coaching-change/",
       "published_at": "2026-12-08T14:17:20Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "news",
-      "impact": "neutral",
-      "score_adjustment": 0,
-      "confidence": 0.88
-    },
-    {
-      "title": "Seahawks improve NFL playoffs outlook with rout of Cowboys; Michigan must pivot after DeBoer rejection",
-      "summary": "Plus, we rank all 42 college bowl games",
-      "url": "https://www.cbssports.com/nfl/news/seahawks-improve-nfl-playoffs-outlook-with-rout-of-cowboys-michigan-must-pivot-after-deboer-rejection/",
-      "published_at": "2026-12-08T13:56:20Z",
       "source": "CBS Sports NFL",
       "source_confidence": 0.88,
       "category": "news",
