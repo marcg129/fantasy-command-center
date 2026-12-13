@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-12T14:48:03.038181Z",
+  "generated_at": "2026-12-13T06:25:24.625376Z",
   "lookback_days": 7,
-  "article_count": 26,
+  "article_count": 27,
   "sources": [
     {
       "source": "CBS Sports NFL",
@@ -20,6 +20,54 @@
     }
   ],
   "articles": [
+    {
+      "title": "Falcons elevate Daniel Jones to serve as backup QB: Could he see any playing time vs. Browns?",
+      "summary": "Jones joined the team in November after he was cut by the Colts",
+      "url": "https://www.cbssports.com/nfl/news/falcons-elevate-daniel-jones-to-serve-as-backup-qb-andy-dalton-browns/",
+      "published_at": "2026-12-12T22:23:26Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "news",
+      "impact": "neutral",
+      "score_adjustment": 0,
+      "confidence": 0.88
+    },
+    {
+      "title": "Dolphins vs. Bears: Miami names starting QB against Chicago as Malik Willis eyes his return from IR",
+      "summary": "Willis returned to the practice field this week after spending the last four weeks on IR",
+      "url": "https://www.cbssports.com/nfl/news/dolphins-name-kyle-mccord-starter-vs-bears-malik-willis/",
+      "published_at": "2026-12-12T21:39:31Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "news",
+      "impact": "neutral",
+      "score_adjustment": 0,
+      "confidence": 0.88
+    },
+    {
+      "title": "Packers vs. Bills on 'SNF': Will Buffalo drop two straight with No. 1 seed on the line?",
+      "summary": "Jordan Love and Green Bay look to defend home turf",
+      "url": "https://www.cbssports.com/nfl/news/packers-vs-bills-sunday-night-football-how-to-watch-preview-prediction/",
+      "published_at": "2026-12-12T20:36:59Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "news",
+      "impact": "neutral",
+      "score_adjustment": 0,
+      "confidence": 0.88
+    },
+    {
+      "title": "Brandon Aiyuk's Week 14 status: Commanders won't elevate former All-Pro wide receiver vs. Texans, per report",
+      "summary": "Aiyuk remains on Washington's practice squad",
+      "url": "https://www.cbssports.com/nfl/news/brandon-aiyuks-week-14-status-commanders-texans/",
+      "published_at": "2026-12-12T16:56:23Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "news",
+      "impact": "neutral",
+      "score_adjustment": 0,
+      "confidence": 0.88
+    },
     {
       "title": "NFL Week 14 injury report: Lions' Jahmyr Gibbs, Rams' Myles Garrett both questionable",
       "summary": "The Lions will be without Penei Sewell and could also be missing Jahmyr Gibbs, while Myles Garrett, Josh Jacobs and other NFL stars enter Week 14 with uncertain availability",
@@ -97,18 +145,6 @@
       "summary": "Kirk Cousins and the Vikings kicked off Week 14 with an unfathomable victory, but Sunday's schedule could cook up even more shocking outcomes",
       "url": "https://www.cbssports.com/nfl/news/nfl-week-14-bold-predictions-chargers-justin-herbert-bengals-chiefs-joe-burrow/",
       "published_at": "2026-12-11T12:40:09Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "news",
-      "impact": "neutral",
-      "score_adjustment": 0,
-      "confidence": 0.88
-    },
-    {
-      "title": "Prisco's Week 14 NFL picks: Packers upset Bills, Chiefs over Bengals and more",
-      "summary": "Pete Prisco reveals all of his Week 14 picks, including the Seahawks to roll over the Giants",
-      "url": "https://www.cbssports.com/nfl/news/pete-priscos-week-14-nfl-picks-packers-bills-jaguars-steelers/",
-      "published_at": "2026-12-11T05:26:08Z",
       "source": "CBS Sports NFL",
       "source_confidence": 0.88,
       "category": "news",
@@ -237,18 +273,6 @@
       "confidence": 0.88
     },
     {
-      "title": "Week 14 NFL odds, lines, totals, spreads for every game, including Vikings-Patriots, Bengals-Chiefs, more",
-      "summary": "See the latest Week 14 NFL odds, spreads, moneylines and totals for every game, including Patriots-Vikings, Bengals-Chiefs and Packers-Bills.",
-      "url": "https://www.cbssports.com/betting/news/week-14-nfl-betting-odds-lines-totals-spreads/",
-      "published_at": "2026-12-10T15:05:05Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "news",
-      "impact": "neutral",
-      "score_adjustment": 0,
-      "confidence": 0.88
-    },
-    {
       "title": "Ranking NFL Week 14's most important games based on playoff odds and projections",
       "summary": "Using the latest postseason projections, we rank the five Week 14 games with the biggest implications for the NFL playoff picture",
       "url": "https://www.cbssports.com/nfl/news/ranking-nfl-week-1-games-playoff-odds-projections-2026/",
@@ -313,18 +337,6 @@
       "summary": "Our five bold calls for Week 14 include Josh Allen's turnovers persisting and Omarion Hampton going off",
       "url": "https://www.cbssports.com/nfl/news/it-wouldnt-shock-me-if-for-nfl-week-14-zac-taylors-seat-heats-up-emeka-egbuka-erupts/",
       "published_at": "2026-12-10T13:00:45Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "news",
-      "impact": "neutral",
-      "score_adjustment": 0,
-      "confidence": 0.88
-    },
-    {
-      "title": "NFL banishes former fourth-round draft pick Perrion Winfrey for at least one year",
-      "summary": "The suspension occurred back in October",
-      "url": "https://www.cbssports.com/nfl/news/nfl-banishes-former-fourth-round-draft-pick-perrion-winfrey-for-one-year/",
-      "published_at": "2026-12-10T01:09:47Z",
       "source": "CBS Sports NFL",
       "source_confidence": 0.88,
       "category": "news",
