@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-17T05:52:34.602654Z",
+  "generated_at": "2026-12-17T13:05:33.102842Z",
   "lookback_days": 7,
-  "article_count": 31,
+  "article_count": 32,
   "sources": [
     {
       "source": "CBS Sports NFL",
@@ -20,6 +20,30 @@
     }
   ],
   "articles": [
+    {
+      "title": "Drew Allar, Will Howard or the 2027 NFL Draft? Welcome to the Steelers' increasingly complicated QB future",
+      "summary": "With the top quarterback prospects potentially out of reach, Pittsburgh needs to know more about its in-house options",
+      "url": "https://www.cbssports.com/nfl/news/drew-allar-will-howard-2027-nfl-draft-steelers-complicated-qb-future/",
+      "published_at": "2026-12-17T12:08:11Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "news",
+      "impact": "neutral",
+      "score_adjustment": 0,
+      "confidence": 0.88
+    },
+    {
+      "title": "Week 15 Super Bowl stock report: Seahawks return to dominant form, Rams fade into darkness",
+      "summary": "We assess the NFL title race after Week 14 and identify three upcoming games that could reshape the Super Bowl picture",
+      "url": "https://www.cbssports.com/nfl/news/week-15-super-bowl-stock-report-playoff-picture-seahawks-rams/",
+      "published_at": "2026-12-17T12:04:53Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "news",
+      "impact": "neutral",
+      "score_adjustment": 0,
+      "confidence": 0.88
+    },
     {
       "title": "NFL Week 15 injuries: Lions licking wounds; Bucky Irving excused from practice by Bucs",
       "summary": "Trevor Lawrence enters concussion protocol on a short week, Mike Evans and Deebo Samuel are questionable for Thursday night, and updates on every practice report",
@@ -373,18 +397,6 @@
       "summary": "Based on the early slate's grades, the Cleveland Browns look like they have new life as a frisky wild-card threat.",
       "url": "https://www.cbssports.com/nfl/news/nfl-week-14-grades-every-team-browns-colts-new-life-eagles-f-early-slate/",
       "published_at": "2026-12-15T04:20:17Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "news",
-      "impact": "neutral",
-      "score_adjustment": 0,
-      "confidence": 0.88
-    },
-    {
-      "title": "Best Kalshi promo code CBSSPORTS55: Earn $55 bonus for Monday Night Football Week 14 Steelers vs. Jaguars",
-      "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades on Steelers vs. Jaguars MNF in NFL Week 14",
-      "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-earn-55-bonus-monday-night-football-week-14-steelers-vs-jaguars/",
-      "published_at": "2026-12-15T01:05:09Z",
       "source": "CBS Sports NFL",
       "source_confidence": 0.88,
       "category": "news",
