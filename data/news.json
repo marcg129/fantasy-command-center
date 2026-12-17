@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-17T00:04:59.005114Z",
+  "generated_at": "2026-12-17T05:52:34.602654Z",
   "lookback_days": 7,
-  "article_count": 30,
+  "article_count": 31,
   "sources": [
     {
       "source": "CBS Sports NFL",
@@ -21,22 +21,22 @@
   ],
   "articles": [
     {
+      "title": "NFL Week 15 injuries: Lions licking wounds; Bucky Irving excused from practice by Bucs",
+      "summary": "Trevor Lawrence enters concussion protocol on a short week, Mike Evans and Deebo Samuel are questionable for Thursday night, and updates on every practice report",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-15-injuries-lions-bucky-irving-excused-from-practice/",
+      "published_at": "2026-12-17T00:37:41Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "availability",
+      "impact": "negative",
+      "score_adjustment": -6,
+      "confidence": 0.88
+    },
+    {
       "title": "Lions fan site concocts devious scheme to get rival QB Caleb Williams in Pro Bowl — at great cost to the Bears",
       "summary": "Detroit fans are putting their hatred of Chicago aside, hoping a Pro Bowl selection for Caleb Williams could create a costly problem for the Bears",
       "url": "https://www.cbssports.com/nfl/news/caleb-williams-contract-bears-pro-bowl-lions-fan-site/",
       "published_at": "2026-12-16T22:50:04Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "news",
-      "impact": "neutral",
-      "score_adjustment": 0,
-      "confidence": 0.88
-    },
-    {
-      "title": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Lakers-Timberwolves, Fresno State-South Alabama",
-      "summary": "Use the latest MGM promo code CBSSPORTS to get $1,500 in bonus bets if your first bet loses for college football, NBA, NFL betting on Wednesday",
-      "url": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-lakers-timberwolves-fresno-state-south-alabama/",
-      "published_at": "2026-12-16T21:44:10Z",
       "source": "CBS Sports NFL",
       "source_confidence": 0.88,
       "category": "news",
@@ -373,6 +373,18 @@
       "summary": "Based on the early slate's grades, the Cleveland Browns look like they have new life as a frisky wild-card threat.",
       "url": "https://www.cbssports.com/nfl/news/nfl-week-14-grades-every-team-browns-colts-new-life-eagles-f-early-slate/",
       "published_at": "2026-12-15T04:20:17Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "news",
+      "impact": "neutral",
+      "score_adjustment": 0,
+      "confidence": 0.88
+    },
+    {
+      "title": "Best Kalshi promo code CBSSPORTS55: Earn $55 bonus for Monday Night Football Week 14 Steelers vs. Jaguars",
+      "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades on Steelers vs. Jaguars MNF in NFL Week 14",
+      "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-earn-55-bonus-monday-night-football-week-14-steelers-vs-jaguars/",
+      "published_at": "2026-12-15T01:05:09Z",
       "source": "CBS Sports NFL",
       "source_confidence": 0.88,
       "category": "news",
