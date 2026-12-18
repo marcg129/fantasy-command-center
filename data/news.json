@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-17T23:38:07.548458Z",
+  "generated_at": "2026-12-18T05:23:53.426408Z",
   "lookback_days": 7,
-  "article_count": 27,
+  "article_count": 28,
   "sources": [
     {
       "source": "CBS Sports NFL",
@@ -21,10 +21,10 @@
   ],
   "articles": [
     {
-      "title": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for 49ers vs. Chargers, Thursday Night Football picks",
-      "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades on Thursday's top games",
-      "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-for-49ers-vs-chargers-thursday-night-football-picks/",
-      "published_at": "2026-12-17T23:31:56Z",
+      "title": "NFL Week 15 picks against the spread: Experts disagree on Bears-Bills, predict Chiefs rebound",
+      "summary": "CBS Sports writers Jordan Dajani and Jared Dubin predict this weekend's top games",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-15-picks-experts-bears-bills-chiefs-2026/",
+      "published_at": "2026-12-18T05:04:54Z",
       "source": "CBS Sports NFL",
       "source_confidence": 0.88,
       "category": "news",
@@ -33,10 +33,34 @@
       "confidence": 0.88
     },
     {
+      "title": "Mike Evans injury update: WR injures Achilles, 49ers to 'wait and see' on severity",
+      "summary": "Evans dealt with Achilles tendinitis in his other leg earlier in the season",
+      "url": "https://www.cbssports.com/nfl/news/49ers-mike-evans-suffers-injury-update-achilles-chargers/",
+      "published_at": "2026-12-18T04:53:33Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "injury",
+      "impact": "watch",
+      "score_adjustment": -3,
+      "confidence": 0.88
+    },
+    {
       "title": "Best Kalshi promo code CBSSPORTS55: Earn $55 bonus for 49ers vs. Chargers, NFL Week 15 Thursday Night Football",
       "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades and predictions on Week 15 Thursday Night Football",
-      "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-earn-55-bonus-49ers-vs-chargers-nfl-week-15-thursday-night-football/",
-      "published_at": "2026-12-17T23:06:05Z",
+      "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-earn-55-bonus-for-49ers-vs-chargers-nfl-week-15-thursday-night-football/",
+      "published_at": "2026-12-18T00:14:35Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "news",
+      "impact": "neutral",
+      "score_adjustment": 0,
+      "confidence": 0.88
+    },
+    {
+      "title": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for 49ers vs. Chargers, Thursday Night Football picks",
+      "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades on Thursday's top games",
+      "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-for-49ers-vs-chargers-thursday-night-football-picks/",
+      "published_at": "2026-12-17T23:31:56Z",
       "source": "CBS Sports NFL",
       "source_confidence": 0.88,
       "category": "news",
@@ -169,18 +193,6 @@
       "summary": "The dek should establish the playoff implications and explain why the projections make this analysis different from a standard Week 15 preview",
       "url": "https://www.cbssports.com/nfl/news/nfl-week-15-playoff-picture-2026-postseason/",
       "published_at": "2026-12-17T13:11:57Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "news",
-      "impact": "neutral",
-      "score_adjustment": 0,
-      "confidence": 0.88
-    },
-    {
-      "title": "NFL Week 15 picks against the spread: Experts disagree on Bears-Bills, predict Chiefs rebound",
-      "summary": "CBS Sports writers Jordan Dajani and Jared Dubin predict this weekend's top games",
-      "url": "https://www.cbssports.com/nfl/news/nfl-week-15-picks-experts-bears-bills-chiefs-2026/",
-      "published_at": "2026-12-17T12:27:54Z",
       "source": "CBS Sports NFL",
       "source_confidence": 0.88,
       "category": "news",
