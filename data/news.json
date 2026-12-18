@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T18:55:10.254314Z",
+  "generated_at": "2026-12-18T23:42:37.285516Z",
   "lookback_days": 7,
   "article_count": 27,
   "sources": [
@@ -20,6 +20,66 @@
     }
   ],
   "articles": [
+    {
+      "title": "Eagles vs. Seahawks where to watch: TV channel, live stream, prediction as Seattle looks to stay hot",
+      "summary": "Seattle looks to make it three straight wins despite a short week and a cross-country flight",
+      "url": "https://www.cbssports.com/nfl/news/eagles-vs-seahawks-where-to-watch-tv-channel-live-stream-prediction-2026/",
+      "published_at": "2026-12-18T23:00:19Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "news",
+      "impact": "neutral",
+      "score_adjustment": 0,
+      "confidence": 0.88
+    },
+    {
+      "title": "Bears vs. Bills prediction, odds, pick: Caleb Williams looks to outduel Josh Allen in Saturday night showdown",
+      "summary": "Both 11-2 powerhouses face off in a potential Super Bowl preview featuring two offenses averaging an identical 30 points per game with their starting QBs",
+      "url": "https://www.cbssports.com/nfl/news/bears-vs-bills-prediction-odds-pick-caleb-williams-josh-allen/",
+      "published_at": "2026-12-18T23:00:18Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "news",
+      "impact": "neutral",
+      "score_adjustment": 0,
+      "confidence": 0.88
+    },
+    {
+      "title": "Should Dak Prescott consider his future with the Cowboys? What potential trades, landing spots look like",
+      "summary": "Would Prescott consider following in Stafford's footsteps at 33-years-old? It would be his choice alone since Dallas doesn't want to ever deal their star QB",
+      "url": "https://www.cbssports.com/nfl/news/should-dak-prescott-consider-future-with-cowboys-potential-trades-landing-spots/",
+      "published_at": "2026-12-18T22:22:49Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "news",
+      "impact": "neutral",
+      "score_adjustment": 0,
+      "confidence": 0.88
+    },
+    {
+      "title": "Ravens place Trey Hendrickson on injured reserve, ending star pass rusher's disappointing 2026 season",
+      "summary": "Hendrickson's injury brings a disappointing first season in Baltimore to an end as the Ravens continue to struggle through an injury-riddled 2026 campaign",
+      "url": "https://www.cbssports.com/nfl/news/ravens-place-trey-hendrickson-on-injured-reserve-2026-season/",
+      "published_at": "2026-12-18T20:19:34Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "injury",
+      "impact": "watch",
+      "score_adjustment": -3,
+      "confidence": 0.88
+    },
+    {
+      "title": "Agent's Take: The economic fallout of a potential Bucky Irving retirement",
+      "summary": "The fallout and potential retirement from the Bucky Irving situation could have financial implications for the Buccaneers going forward.",
+      "url": "https://www.cbssports.com/nfl/news/agents-take-economic-fallout-potential-bucky-irving-retirement/",
+      "published_at": "2026-12-18T20:04:42Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "news",
+      "impact": "neutral",
+      "score_adjustment": 0,
+      "confidence": 0.88
+    },
     {
       "title": "Tom Brady says one NFL team has a sneaky good home-field advantage late in the season and he might be right",
       "summary": "The seven-time Super Bowl champion explained why Miami's warm weather can be a nightmare for visiting teams late in the season",
@@ -141,34 +201,10 @@
       "confidence": 0.88
     },
     {
-      "title": "Should Dak Prescott consider his future with the Cowboys? What potential trades, landing spots look like",
-      "summary": "Would Prescott consider following in Stafford's footsteps at 33-years-old?",
-      "url": "https://www.cbssports.com/nfl/news/should-dak-prescott-consider-future-with-cowboys-potential-trades-landing-spots/",
-      "published_at": "2026-12-18T13:11:22Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "news",
-      "impact": "neutral",
-      "score_adjustment": 0,
-      "confidence": 0.88
-    },
-    {
       "title": "NFL odds, picks, predictions: Bears, Rams part of Week 15 parlays for favorites, underdogs",
       "summary": "SportsLine football expert Mike Tierney breaks down his top parlays for Week 14 NFL games",
       "url": "https://www.cbssports.com/nfl/news/nfl-odds-picks-predictions-bears-rams-part-of-week-15-parlays-for-favorites-underdogs/",
       "published_at": "2026-12-18T12:45:22Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "news",
-      "impact": "neutral",
-      "score_adjustment": 0,
-      "confidence": 0.88
-    },
-    {
-      "title": "NFL Week 15 picks against the spread: Experts disagree on Bears-Bills, predict Chiefs rebound",
-      "summary": "CBS Sports writers Jordan Dajani and Jared Dubin predict this weekend's top games",
-      "url": "https://www.cbssports.com/nfl/news/nfl-week-15-picks-experts-bears-bills-chiefs-2026/",
-      "published_at": "2026-12-18T05:04:54Z",
       "source": "CBS Sports NFL",
       "source_confidence": 0.88,
       "category": "news",
@@ -306,42 +342,6 @@
       "category": "news",
       "impact": "neutral",
       "score_adjustment": 0,
-      "confidence": 0.88
-    },
-    {
-      "title": "Drew Allar, Will Howard or the 2027 NFL Draft? Welcome to the Steelers' increasingly complicated QB future",
-      "summary": "With the top quarterback prospects potentially out of reach, Pittsburgh needs to know more about its in-house options",
-      "url": "https://www.cbssports.com/nfl/news/drew-allar-will-howard-2027-nfl-draft-steelers-complicated-qb-future/",
-      "published_at": "2026-12-17T12:08:11Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "news",
-      "impact": "neutral",
-      "score_adjustment": 0,
-      "confidence": 0.88
-    },
-    {
-      "title": "Week 15 Super Bowl stock report: Seahawks return to dominant form, Rams fade into darkness",
-      "summary": "We assess the NFL title race after Week 14 and identify three upcoming games that could reshape the Super Bowl picture",
-      "url": "https://www.cbssports.com/nfl/news/week-15-super-bowl-stock-report-playoff-picture-seahawks-rams/",
-      "published_at": "2026-12-17T12:04:53Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "news",
-      "impact": "neutral",
-      "score_adjustment": 0,
-      "confidence": 0.88
-    },
-    {
-      "title": "NFL Week 15 injuries: Lions licking wounds; Bucky Irving excused from practice by Bucs",
-      "summary": "Trevor Lawrence enters concussion protocol on a short week, Mike Evans and Deebo Samuel are questionable for Thursday night, and updates on every practice report",
-      "url": "https://www.cbssports.com/nfl/news/nfl-week-15-injuries-lions-bucky-irving-excused-from-practice/",
-      "published_at": "2026-12-17T00:37:41Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "availability",
-      "impact": "negative",
-      "score_adjustment": -6,
       "confidence": 0.88
     }
   ]
