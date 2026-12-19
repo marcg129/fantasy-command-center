@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T17:05:27.345030Z",
+  "generated_at": "2026-12-19T21:18:29.822153Z",
   "lookback_days": 7,
   "article_count": 24,
   "sources": [
@@ -20,6 +20,66 @@
     }
   ],
   "articles": [
+    {
+      "title": "Kalshi promo code CBSSPORTS55: Claim $55 bonus for Seahawks-Eagles, Miami-Texas Tech, Bills-Bears on Saturday",
+      "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades during Saturday's college football and NFL games",
+      "url": "https://www.cbssports.com/prediction/news/kalshi-promo-code-cbssports55-claim-55-bonus-seahawks-eagles-miami-texas-tech-bills-bears-on-saturday/",
+      "published_at": "2026-12-19T21:15:13Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "news",
+      "impact": "neutral",
+      "score_adjustment": 0,
+      "confidence": 0.88
+    },
+    {
+      "title": "Dolphins elevate QB Malik Willis against his former team: How his performance could impact draft",
+      "summary": "Willis sat out the last five games due to a groin injury",
+      "url": "https://www.cbssports.com/nfl/news/dolphins-elevate-qb-malik-willis-against-hformer-team-performance-impact-draft/",
+      "published_at": "2026-12-19T19:49:23Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "injury",
+      "impact": "watch",
+      "score_adjustment": -3,
+      "confidence": 0.88
+    },
+    {
+      "title": "Agent's Take: The economic fallout of a potential Bucky Irving retirement",
+      "summary": "The fallout and potential retirement from the Bucky Irving situation could have financial implications for the Buccaneers going forward.",
+      "url": "https://www.cbssports.com/nfl/news/agents-take-economic-fallout-potential-bucky-irving-retirement/",
+      "published_at": "2026-12-19T19:05:25Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "news",
+      "impact": "neutral",
+      "score_adjustment": 0,
+      "confidence": 0.88
+    },
+    {
+      "title": "Vikings vs. Lions: Minnesota aims to clinch playoff berth against ailing Detroit offense",
+      "summary": "Injuries on the Lions' offensive line tilt the AFC North showdown in the Vikings' favor, but Jahmyr Gibbs will be back in action",
+      "url": "https://www.cbssports.com/nfl/news/vikings-vs-lions-minnesota-clinch-playoff-berth-ailing-detroit-offense/",
+      "published_at": "2026-12-19T18:45:35Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "news",
+      "impact": "neutral",
+      "score_adjustment": 0,
+      "confidence": 0.88
+    },
+    {
+      "title": "Bears vs. Bills odds, NFL picks, prediction, start time: Use Polymarket promo code CBSSPORTS for $25 bonus",
+      "summary": "Get a $25 bonus with the Polymarket promo code CBSSPORTS for Bills vs. Bears on Saturday night",
+      "url": "https://www.cbssports.com/prediction/news/bears-vs-bills-odds-nfl-picks-prediction-start-time-use-polymarket-promo-code-cbssports-for-25-bonus/",
+      "published_at": "2026-12-19T18:42:09Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "news",
+      "impact": "neutral",
+      "score_adjustment": 0,
+      "confidence": 0.88
+    },
     {
       "title": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Bears-Bills, Miami-Texas Tech, NFL betting",
       "summary": "Use the latest MGM promo code CBSSPORTS to get $1,500 in bonus bets if your first bet loses for college football, NFL betting on Saturday",
@@ -45,18 +105,6 @@
       "confidence": 0.88
     },
     {
-      "title": "Bears vs. Bills odds, NFL picks, prediction, start time: Use Polymarket promo code CBSSPORTS for $25 bonus",
-      "summary": "Get a $25 bonus with the Polymarket promo code CBSSPORTS for Bills vs. Bears on Saturday night",
-      "url": "https://www.cbssports.com/prediction/news/bears-vs-bills-odds-nfl-picks-prediction-start-time-use-polymarket-promo-code-cbssports-25-bonus/",
-      "published_at": "2026-12-19T15:23:18Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "news",
-      "impact": "neutral",
-      "score_adjustment": 0,
-      "confidence": 0.88
-    },
-    {
       "title": "Bears vs. Bills prediction, odds, pick: Caleb Williams looks to outduel Josh Allen in Saturday night showdown",
       "summary": "Both 11-2 powerhouses face off in a potential Super Bowl preview featuring two offenses averaging an identical 30 points per game with their starting QBs",
       "url": "https://www.cbssports.com/nfl/news/bears-vs-bills-prediction-odds-pick-caleb-williams-josh-allen/",
@@ -73,18 +121,6 @@
       "summary": "Seattle looks to make it three straight wins despite a short week and a cross-country flight",
       "url": "https://www.cbssports.com/nfl/news/eagles-vs-seahawks-where-to-watch-tv-channel-live-stream-prediction-2026/",
       "published_at": "2026-12-19T15:11:48Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "news",
-      "impact": "neutral",
-      "score_adjustment": 0,
-      "confidence": 0.88
-    },
-    {
-      "title": "Kalshi promo code CBSSPORTS55: Claim $55 bonus for Miami-Texas Tech, Bears-Bills, Seahawks-Eagles on Saturday",
-      "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades on Saturday's college football and NFL games",
-      "url": "https://www.cbssports.com/prediction/news/kalshi-promo-code-cbssports55-claim-55-bonus-miami-texas-tech-bears-bills-seahawks-eagles-saturday/",
-      "published_at": "2026-12-19T14:27:39Z",
       "source": "CBS Sports NFL",
       "source_confidence": 0.88,
       "category": "news",
@@ -150,18 +186,6 @@
       "category": "injury",
       "impact": "watch",
       "score_adjustment": -3,
-      "confidence": 0.88
-    },
-    {
-      "title": "Agent's Take: The economic fallout of a potential Bucky Irving retirement",
-      "summary": "The fallout and potential retirement from the Bucky Irving situation could have financial implications for the Buccaneers going forward.",
-      "url": "https://www.cbssports.com/nfl/news/agents-take-economic-fallout-potential-bucky-irving-retirement/",
-      "published_at": "2026-12-18T20:04:42Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "news",
-      "impact": "neutral",
-      "score_adjustment": 0,
       "confidence": 0.88
     },
     {
@@ -277,30 +301,6 @@
       "summary": "SportsLine football expert Mike Tierney breaks down his top parlays for Week 14 NFL games",
       "url": "https://www.cbssports.com/nfl/news/nfl-odds-picks-predictions-bears-rams-part-of-week-15-parlays-for-favorites-underdogs/",
       "published_at": "2026-12-18T12:45:22Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "news",
-      "impact": "neutral",
-      "score_adjustment": 0,
-      "confidence": 0.88
-    },
-    {
-      "title": "Mike Evans injury update: WR injures Achilles, 49ers to 'wait and see' on severity",
-      "summary": "Evans dealt with Achilles tendinitis in his other leg earlier in the season",
-      "url": "https://www.cbssports.com/nfl/news/49ers-mike-evans-suffers-injury-update-achilles-chargers/",
-      "published_at": "2026-12-18T04:53:33Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "injury",
-      "impact": "watch",
-      "score_adjustment": -3,
-      "confidence": 0.88
-    },
-    {
-      "title": "Best Kalshi promo code CBSSPORTS55: Earn $55 bonus for 49ers vs. Chargers, NFL Week 15 Thursday Night Football",
-      "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades and predictions on Week 15 Thursday Night Football",
-      "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-earn-55-bonus-for-49ers-vs-chargers-nfl-week-15-thursday-night-football/",
-      "published_at": "2026-12-18T00:14:35Z",
       "source": "CBS Sports NFL",
       "source_confidence": 0.88,
       "category": "news",
