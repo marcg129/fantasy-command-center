@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T23:42:37.285516Z",
+  "generated_at": "2026-12-19T05:13:10.234293Z",
   "lookback_days": 7,
   "article_count": 27,
   "sources": [
@@ -21,10 +21,22 @@
   ],
   "articles": [
     {
-      "title": "Eagles vs. Seahawks where to watch: TV channel, live stream, prediction as Seattle looks to stay hot",
-      "summary": "Seattle looks to make it three straight wins despite a short week and a cross-country flight",
-      "url": "https://www.cbssports.com/nfl/news/eagles-vs-seahawks-where-to-watch-tv-channel-live-stream-prediction-2026/",
-      "published_at": "2026-12-18T23:00:19Z",
+      "title": "NFL Week 15 injury report: Lions' Jahmyr Gibbs back in action, Rams' Myles Garrett questionable",
+      "summary": "The Jacksonville Jaguars will be without quarterback Trevor Lawrence (concussion)",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-15-injury-report-lions-jahmyr-gibbs-back-rams-myles-garrett-questionable/",
+      "published_at": "2026-12-19T02:00:56Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "injury",
+      "impact": "watch",
+      "score_adjustment": -3,
+      "confidence": 0.88
+    },
+    {
+      "title": "Bears vs. Bills prediction, odds, pick: Caleb Williams looks to outduel Josh Allen in Saturday night showdown",
+      "summary": "Both 11-2 powerhouses face off in a potential Super Bowl preview featuring two offenses averaging an identical 30 points per game with their starting QBs",
+      "url": "https://www.cbssports.com/nfl/news/bears-vs-bills-prediction-odds-pick-caleb-williams-josh-allen/",
+      "published_at": "2026-12-19T00:37:43Z",
       "source": "CBS Sports NFL",
       "source_confidence": 0.88,
       "category": "news",
@@ -33,10 +45,10 @@
       "confidence": 0.88
     },
     {
-      "title": "Bears vs. Bills prediction, odds, pick: Caleb Williams looks to outduel Josh Allen in Saturday night showdown",
-      "summary": "Both 11-2 powerhouses face off in a potential Super Bowl preview featuring two offenses averaging an identical 30 points per game with their starting QBs",
-      "url": "https://www.cbssports.com/nfl/news/bears-vs-bills-prediction-odds-pick-caleb-williams-josh-allen/",
-      "published_at": "2026-12-18T23:00:18Z",
+      "title": "Eagles vs. Seahawks where to watch: TV channel, live stream, prediction as Seattle looks to stay hot",
+      "summary": "Seattle looks to make it three straight wins despite a short week and a cross-country flight",
+      "url": "https://www.cbssports.com/nfl/news/eagles-vs-seahawks-where-to-watch-tv-channel-live-stream-prediction-2026/",
+      "published_at": "2026-12-18T23:00:19Z",
       "source": "CBS Sports NFL",
       "source_confidence": 0.88,
       "category": "news",
@@ -325,18 +337,6 @@
       "summary": "Matthew Stafford's and Sean McVay's potential departure could turn a lost 2026 season into the end of an era in Los Angeles",
       "url": "https://www.cbssports.com/nfl/news/rams-2027-offseason-overhaul-matthew-stafford-sean-mcvay-nfl-draft/",
       "published_at": "2026-12-17T13:31:13Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "news",
-      "impact": "neutral",
-      "score_adjustment": 0,
-      "confidence": 0.88
-    },
-    {
-      "title": "NFL Week 15 playoff picture: Five games that could dramatically alter postseason chances",
-      "summary": "The dek should establish the playoff implications and explain why the projections make this analysis different from a standard Week 15 preview",
-      "url": "https://www.cbssports.com/nfl/news/nfl-week-15-playoff-picture-2026-postseason/",
-      "published_at": "2026-12-17T13:11:57Z",
       "source": "CBS Sports NFL",
       "source_confidence": 0.88,
       "category": "news",
