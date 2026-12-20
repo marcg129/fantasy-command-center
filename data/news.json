@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-20T20:05:21.040284Z",
+  "generated_at": "2026-12-20T23:34:19.094344Z",
   "lookback_days": 7,
-  "article_count": 20,
+  "article_count": 21,
   "sources": [
     {
       "source": "CBS Sports NFL",
@@ -20,6 +20,90 @@
     }
   ],
   "articles": [
+    {
+      "title": "NFL Week 15 winners and losers: Panthers, Jaguars clinch divisions while hot-seat coaches reach new lows",
+      "summary": "By clinching postseason berths, the Panthers and Jaguars dealt devastating blows to a couple of coaches fighting for their jobs",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-15-winners-losers-panthers-jaguars-hot-seat-coaches-reach-new-lows/",
+      "published_at": "2026-12-20T23:20:41Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "news",
+      "impact": "neutral",
+      "score_adjustment": 0,
+      "confidence": 0.88
+    },
+    {
+      "title": "Week 15 overreactions: NFC East race over? Bears, Bengals aren't Super Bowl caliber teams?",
+      "summary": "The Giants got a massive win, the Commanders suffered a massive loss, and other developments from the week",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-15-overreactions-nfc-east-commanders-giants-bengals-bears/",
+      "published_at": "2026-12-20T23:11:23Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "news",
+      "impact": "neutral",
+      "score_adjustment": 0,
+      "confidence": 0.88
+    },
+    {
+      "title": "James Harrison rips Steelers for not playing young QBs following disastrous ending vs. Ravens",
+      "summary": "Pittsburgh's offense hasn't generated many points with Mason Rudolph under center",
+      "url": "https://www.cbssports.com/nfl/news/james-harrison-rips-steelers-not-playing-young-qbs-disastrous-ending-ravens/",
+      "published_at": "2026-12-20T22:30:07Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "news",
+      "impact": "neutral",
+      "score_adjustment": 0,
+      "confidence": 0.88
+    },
+    {
+      "title": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Lions-Vikings, Sunday Night Football predictions",
+      "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades during Sunday's NFL games",
+      "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-lions-vikings-sunday-night-football-predictions/",
+      "published_at": "2026-12-20T22:24:37Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "news",
+      "impact": "neutral",
+      "score_adjustment": 0,
+      "confidence": 0.88
+    },
+    {
+      "title": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Vikings-Lions, Sunday Night Football, NFL betting",
+      "summary": "Use the latest MGM promo code CBSSPORTS to get $1,500 in bonus bets if your first bet loses for NFL betting on Sunday",
+      "url": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-vikings-lions-sunday-night-football-nfl-betting/",
+      "published_at": "2026-12-20T22:09:27Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "news",
+      "impact": "neutral",
+      "score_adjustment": 0,
+      "confidence": 0.88
+    },
+    {
+      "title": "Bears to sign veteran defensive back C.J. Gardner-Johnson amid slew of defensive injuries",
+      "summary": "A rash of injuries against Buffalo left Chicago thin on the back end, with a quick turnaround before hosting the Packers on Christmas",
+      "url": "https://www.cbssports.com/nfl/news/bears-to-sign-veteran-defensive-back-c-j-gardner-johnson/",
+      "published_at": "2026-12-20T21:49:21Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "news",
+      "impact": "neutral",
+      "score_adjustment": 0,
+      "confidence": 0.88
+    },
+    {
+      "title": "Cowboys vs. Rams odds, Week 15 NFL predictions: Use best Kalshi promo code CBSSPORTS55 for $55 bonus",
+      "summary": "Here's a closer look at the top markets available at Kalshi for Cowboys vs. Rams as part of NFL Week 15 on Sunday",
+      "url": "https://www.cbssports.com/prediction/news/cowboys-rams-odds-week-15-nfl-predictions-best-kalshi-promo-code-cbssports55-for-55-bonus/",
+      "published_at": "2026-12-20T20:05:12Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "news",
+      "impact": "neutral",
+      "score_adjustment": 0,
+      "confidence": 0.88
+    },
     {
       "title": "Stefon Diggs reaches historic milestone as Commanders aim to catch Giants in NFC East race",
       "summary": "Diggs had a strong first half against the Falcons",
@@ -49,18 +133,6 @@
       "summary": "The Dolphins and Packers play in Week 15, and we'll look at the prediction markets available for the game on Kalshi",
       "url": "https://www.cbssports.com/prediction/news/dolphins-packers-odds-week-15-nfl-predictions-best-kalshi-promo-code-cbssports55-55-bonus/",
       "published_at": "2026-12-20T17:29:02Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "news",
-      "impact": "neutral",
-      "score_adjustment": 0,
-      "confidence": 0.88
-    },
-    {
-      "title": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Vikings-Lions, Rams-Cowboys, NFL betting",
-      "summary": "Use the latest MGM promo code CBSSPORTS to get $1,500 in bonus bets if your first bet loses for NFL betting on Sunday",
-      "url": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-vikings-lions-rams-cowboys-nfl-betting/",
-      "published_at": "2026-12-20T17:01:58Z",
       "source": "CBS Sports NFL",
       "source_confidence": 0.88,
       "category": "news",
@@ -165,18 +237,6 @@
       "confidence": 0.88
     },
     {
-      "title": "Agent's Take: The economic fallout of a potential Bucky Irving retirement",
-      "summary": "The fallout and potential retirement from the Bucky Irving situation could have financial implications for the Buccaneers going forward.",
-      "url": "https://www.cbssports.com/nfl/news/agents-take-economic-fallout-potential-bucky-irving-retirement/",
-      "published_at": "2026-12-19T19:05:25Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "news",
-      "impact": "neutral",
-      "score_adjustment": 0,
-      "confidence": 0.88
-    },
-    {
       "title": "Vikings vs. Lions: Minnesota aims to clinch playoff berth against ailing Detroit offense",
       "summary": "Injuries on the Lions' offensive line tilt the AFC North showdown in the Vikings' favor, but Jahmyr Gibbs will be back in action",
       "url": "https://www.cbssports.com/nfl/news/vikings-vs-lions-minnesota-clinch-playoff-berth-ailing-detroit-offense/",
@@ -205,54 +265,6 @@
       "summary": "Seattle looks to make it three straight wins despite a short week and a cross-country flight",
       "url": "https://www.cbssports.com/nfl/news/eagles-vs-seahawks-where-to-watch-tv-channel-live-stream-prediction-2026/",
       "published_at": "2026-12-19T15:11:48Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "news",
-      "impact": "neutral",
-      "score_adjustment": 0,
-      "confidence": 0.88
-    },
-    {
-      "title": "NFL Week 15 injury report: Lions' Jahmyr Gibbs back in action, Rams' Myles Garrett questionable",
-      "summary": "The Jacksonville Jaguars will be without quarterback Trevor Lawrence (concussion)",
-      "url": "https://www.cbssports.com/nfl/news/nfl-week-15-injury-report-lions-jahmyr-gibbs-back-rams-myles-garrett-questionable/",
-      "published_at": "2026-12-19T05:29:27Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "injury",
-      "impact": "watch",
-      "score_adjustment": -3,
-      "confidence": 0.88
-    },
-    {
-      "title": "Ravens place Trey Hendrickson on injured reserve, ending star pass rusher's disappointing 2026 season",
-      "summary": "Hendrickson's injury brings a disappointing first season in Baltimore to an end as the Ravens continue to struggle through an injury-riddled 2026 campaign",
-      "url": "https://www.cbssports.com/nfl/news/ravens-place-trey-hendrickson-on-injured-reserve-2026-season/",
-      "published_at": "2026-12-18T20:19:34Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "injury",
-      "impact": "watch",
-      "score_adjustment": -3,
-      "confidence": 0.88
-    },
-    {
-      "title": "Tom Brady says one NFL team has a sneaky good home-field advantage late in the season and he might be right",
-      "summary": "The seven-time Super Bowl champion explained why Miami's warm weather can be a nightmare for visiting teams late in the season",
-      "url": "https://www.cbssports.com/nfl/news/tom-brady-miami-dolphins-home-field-advantage/",
-      "published_at": "2026-12-18T17:30:11Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "news",
-      "impact": "neutral",
-      "score_adjustment": 0,
-      "confidence": 0.88
-    },
-    {
-      "title": "Vikings vs. Lions: How Jared Goff can overcome Brian Flores' blitz-heavy defense in pivotal NFC North clash",
-      "summary": "Brian Flores' aggressive defense has increasingly frustrated Jared Goff, and Detroit must find answers with three starting offensive linemen sidelined for a pivotal NFC North matchup",
-      "url": "https://www.cbssports.com/nfl/news/vikings-vs-lions-jared-goff-brian-flores-blitz-nfc-north/",
-      "published_at": "2026-12-18T17:00:28Z",
       "source": "CBS Sports NFL",
       "source_confidence": 0.88,
       "category": "news",
