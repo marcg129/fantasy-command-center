@@ -1,6 +1,6 @@
 {
   "calibration_snapshot": true,
-  "generated_at": "2026-12-21T06:08:22.962156Z",
+  "generated_at": "2026-12-21T16:01:19.531888Z",
   "player_count": 1184,
   "players": {
     "10210": {
@@ -25682,7 +25682,7 @@
   },
   "season": 2026,
   "season_type": "regular",
-  "snapshot_local_time": "2026-12-21T01:08:22.962156-05:00",
+  "snapshot_local_time": "2026-12-21T11:01:19.531888-05:00",
   "snapshot_policy": "latest refresh through Thursday 18:00 America/New_York",
   "source": "Sleeper weekly projections",
   "source_url": "https://api.sleeper.app/v1/projections/nfl/regular/2026/15",
