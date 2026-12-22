@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-22T15:53:05.808155Z",
+  "generated_at": "2026-12-22T21:28:28.009576Z",
   "lookback_days": 7,
-  "article_count": 26,
+  "article_count": 28,
   "sources": [
     {
       "source": "CBS Sports NFL",
@@ -20,6 +20,114 @@
     }
   ],
   "articles": [
+    {
+      "title": "Ravens WR Rashod Bateman placed on NFL exempt list following domestic violence indictment",
+      "summary": "Bateman is barred from Ravens games and team activities after being indicted on charges stemming from an alleged incident involving the mother of his child",
+      "url": "https://www.cbssports.com/nfl/news/ravens-wr-rashod-bateman-nfl-exempt-list-domestic-violence-indictment/",
+      "published_at": "2026-12-22T19:58:47Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "news",
+      "impact": "neutral",
+      "score_adjustment": 0,
+      "confidence": 0.88
+    },
+    {
+      "title": "When tanking goes wrong: How the Chargers-Dolphins winner could win again at the 2027 NFL Draft",
+      "summary": "History is littered with teams that won meaningless games and landed franchise-changing players.",
+      "url": "https://www.cbssports.com/nfl/news/when-tanking-goes-wrong-chargers-dolphins-2027-nfl-draft/",
+      "published_at": "2026-12-22T19:42:51Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "news",
+      "impact": "neutral",
+      "score_adjustment": 0,
+      "confidence": 0.88
+    },
+    {
+      "title": "NFL playoff clinching scenarios for Week 16: Five teams can punch postseason, here are all 14 scenarios",
+      "summary": "The Bears, Lions, Vikings, Giants and Broncos can all clinch playoff berths in Week 16, while the Bills and 49ers have a chance to secure home-field advantage throughout the postseason",
+      "url": "https://www.cbssports.com/nfl/news/nfl-playoff-clinching-scenarios-week-16-2026-scenarios/",
+      "published_at": "2026-12-22T19:15:50Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "news",
+      "impact": "neutral",
+      "score_adjustment": 0,
+      "confidence": 0.88
+    },
+    {
+      "title": "NFL Week 16 picks and score predictions: Jets shock Patriots, Rams pull off Christmas stunner over Seahawks",
+      "summary": "John Breech makes his Week 16 NFL predictions, including a Christmas Day upset in Seattle, a playoff-clinching win for Chicago and a revenge victory for Buffalo",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-16-picks-score-predictions-jets-patriots-rams-christmas/",
+      "published_at": "2026-12-22T17:13:45Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "news",
+      "impact": "neutral",
+      "score_adjustment": 0,
+      "confidence": 0.88
+    },
+    {
+      "title": "Daniel Jones gets another NFL chance as Falcons make surprising QB switch",
+      "summary": "Jones will become Atlanta's fourth starting quarterback this season, replacing Andy Dalton",
+      "url": "https://www.cbssports.com/nfl/news/daniel-jones-falcons-starting-qb-switch-2026/",
+      "published_at": "2026-12-22T17:00:56Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "role",
+      "impact": "positive",
+      "score_adjustment": 4,
+      "confidence": 0.88
+    },
+    {
+      "title": "NFL makes flex scheduling move for Week 17: 49ers booted out of Sunday night, two Saturday games announced",
+      "summary": "The NFL's best team just got flexed out of Sunday night",
+      "url": "https://www.cbssports.com/nfl/news/nfl-flex-scheduling-week-17-two-saturday-games-announced/",
+      "published_at": "2026-12-22T16:58:45Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "news",
+      "impact": "neutral",
+      "score_adjustment": 0,
+      "confidence": 0.88
+    },
+    {
+      "title": "What's at stake in NFL Week 16: Broncos-Bills for AFC's No. 1 seed, Dolphins-Chargers for top pick in draft",
+      "summary": "Plus, an NFC West showdown could determine the NFC's No. 7 seed",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-16-key-games-broncos-bills-afcs-no-1-seed-dolphins-chargers-top-pick-draft/",
+      "published_at": "2026-12-22T16:52:05Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "news",
+      "impact": "neutral",
+      "score_adjustment": 0,
+      "confidence": 0.88
+    },
+    {
+      "title": "Jerry Jones drops telling hint about Brian Schottenheimer's future as Cowboys coach",
+      "summary": "Jerry Jones appears to be losing patience with Brian Schottenheimer, but his apparent vision for the Cowboys' next coaching hire could create even bigger problems",
+      "url": "https://www.cbssports.com/nfl/news/dallas-cowboys-coach-jerry-jones-brian-schottenheimers/",
+      "published_at": "2026-12-22T16:14:51Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "news",
+      "impact": "neutral",
+      "score_adjustment": 0,
+      "confidence": 0.88
+    },
+    {
+      "title": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Arizona State-Washington, Pistons-Thunder",
+      "summary": "Use the latest MGM promo code CBSSPORTS to get $1,500 in bonus bets if your first bet loses for college football, NBA, NFL betting on Tuesday",
+      "url": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-arizona-state-washington-pistons-thunder/",
+      "published_at": "2026-12-22T15:31:13Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "news",
+      "impact": "neutral",
+      "score_adjustment": 0,
+      "confidence": 0.88
+    },
     {
       "title": "NFC playoff picture: Ranking 5 wild-card contenders as Packers, Rams fight for postseason spots",
       "summary": "With three weeks remaining, the NFC wild-card race is heating up",
@@ -90,18 +198,6 @@
       "category": "injury",
       "impact": "watch",
       "score_adjustment": -3,
-      "confidence": 0.88
-    },
-    {
-      "title": "NFL Week 16 picks and score predictions: Jets shock Patriots, Rams pull of Christmas stunner over Seahawks",
-      "summary": "John Breech makes his Week 16 NFL predictions, including a Christmas Day upset in Seattle, a playoff-clinching win for Chicago and a revenge victory for Buffalo",
-      "url": "https://www.cbssports.com/nfl/news/nfl-week-16-picks-score-predictions-jets-patriots-rams-christmas/",
-      "published_at": "2026-12-22T13:15:10Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "news",
-      "impact": "neutral",
-      "score_adjustment": 0,
       "confidence": 0.88
     },
     {
@@ -237,18 +333,6 @@
       "confidence": 0.88
     },
     {
-      "title": "How to fix slumping Steelers: Mike McCarthy needs to take Aaron Rodgers' advice before it's too late",
-      "summary": "McCarthy didn't listen to Rodgers a month ago, but he needs to heed his advice now if the Steelers are going to turn things around",
-      "url": "https://www.cbssports.com/nfl/news/how-to-fix-slumping-steelers-mike-mccarthy-take-aaron-rodgers-advice/",
-      "published_at": "2026-12-21T17:41:45Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "news",
-      "impact": "neutral",
-      "score_adjustment": 0,
-      "confidence": 0.88
-    },
-    {
       "title": "Lions' Jack Campbell out of hospital, continues to progress in recovery from neck injury",
       "summary": "Campbell is nearly two months removed from a frightening in-game incident",
       "url": "https://www.cbssports.com/nfl/news/lions-jack-campbell-update-neck-injury-recovery/",
@@ -270,66 +354,6 @@
       "category": "injury",
       "impact": "watch",
       "score_adjustment": -3,
-      "confidence": 0.88
-    },
-    {
-      "title": "Cowboys legend Michael Irvin offers to pitch in 'personal money' to hire away Bill Belichick",
-      "summary": "The Pro Football Hall of Famer wants to bring UNC's coach to Dallas",
-      "url": "https://www.cbssports.com/nfl/news/cowboys-coaching-michael-irvin-offers-to-pitch-in-personal-money-bill-belichick/",
-      "published_at": "2026-12-21T15:34:36Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "news",
-      "impact": "neutral",
-      "score_adjustment": 0,
-      "confidence": 0.88
-    },
-    {
-      "title": "Story of Giants underdog John Tuggle hits the big screen in new film 'Mr. Irrelevant'",
-      "summary": "David Corenswet and Michael Shannon star in the true story of how the final pick of the 1983 draft earned Bill Parcells' trust and inspired the New York Giants",
-      "url": "https://www.cbssports.com/nfl/news/story-of-giants-underdog-john-tuggle-hits-the-big-screen-in-new-film-mr-irrelevant/",
-      "published_at": "2026-12-21T14:59:25Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "news",
-      "impact": "neutral",
-      "score_adjustment": 0,
-      "confidence": 0.88
-    },
-    {
-      "title": "Cover 32: Buy all the stock in this young QB, plus game balls, biggest gaffes from Week 15",
-      "summary": "Tyler Sullivan dives into all of the biggest items from Week 15 in the NFL, including Tetairoa McMillan's monster day and more late-game heroics from Bo Nix",
-      "url": "https://www.cbssports.com/nfl/news/nfl-cover-32-buy-stock-in-cam-ward-plus-game-balls-biggest-gaffes-week-15/",
-      "published_at": "2026-12-21T13:10:13Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "news",
-      "impact": "neutral",
-      "score_adjustment": 0,
-      "confidence": 0.88
-    },
-    {
-      "title": "NFL Week 16 early odds: Bills favored over Broncos in Christmas showdown, betting lines for every game",
-      "summary": "The NFL's holiday slate features three Christmas Day showdowns, including a pivotal AFC matchup between the Bills and Broncos",
-      "url": "https://www.cbssports.com/nfl/news/nfl-week-16-odds-betting-lines-for-every-game-2026/",
-      "published_at": "2026-12-21T12:34:39Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "news",
-      "impact": "neutral",
-      "score_adjustment": 0,
-      "confidence": 0.88
-    },
-    {
-      "title": "Lions vs. Vikings odds, picks, prediction, time: Use Polymarket promo code CBSSPORTS for $25 bonus on SNF",
-      "summary": "Use the latest Polymarket promo code to make predictions for Lions vs. Vikings in NFL Week 15",
-      "url": "https://www.cbssports.com/prediction/news/lions-vs-vikings-odds-picks-prediction-time-use-polymarket-promo-code-cbssports-for-25-bonus-on-snf/",
-      "published_at": "2026-12-21T00:46:05Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "news",
-      "impact": "neutral",
-      "score_adjustment": 0,
       "confidence": 0.88
     }
   ]
