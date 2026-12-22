@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T06:44:07.387142Z",
+  "generated_at": "2026-12-22T15:53:05.808155Z",
   "lookback_days": 7,
   "article_count": 26,
   "sources": [
@@ -20,6 +20,90 @@
     }
   ],
   "articles": [
+    {
+      "title": "NFC playoff picture: Ranking 5 wild-card contenders as Packers, Rams fight for postseason spots",
+      "summary": "With three weeks remaining, the NFC wild-card race is heating up",
+      "url": "https://www.cbssports.com/nfl/news/nfc-playoff-picture-nfl-packers-rams-2026/",
+      "published_at": "2026-12-22T15:25:41Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "news",
+      "impact": "neutral",
+      "score_adjustment": 0,
+      "confidence": 0.88
+    },
+    {
+      "title": "Amon-Ra St. Brown injury update: Lions star WR gets good news after tests conducted on ribs",
+      "summary": "St. Brown did not come out of the locker room with the team after halftime on Sunday",
+      "url": "https://www.cbssports.com/nfl/news/amon-ra-st-brown-injury-lions-rib-vikings/",
+      "published_at": "2026-12-22T15:00:06Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "injury",
+      "impact": "watch",
+      "score_adjustment": -3,
+      "confidence": 0.88
+    },
+    {
+      "title": "Eagles to start Tanner McKee vs. Texans after Joe Milton III suffers ankle injury",
+      "summary": "The Eagles are making another quarterback change after Joe Milton III suffered an injury that could end his season, putting Tanner McKee back under center",
+      "url": "https://www.cbssports.com/nfl/news/eagles-qb-tanner-mckee-texans-joe-milton-injury/",
+      "published_at": "2026-12-22T14:42:16Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "injury",
+      "impact": "watch",
+      "score_adjustment": -3,
+      "confidence": 0.88
+    },
+    {
+      "title": "Six lessons from Week 15: Dan Campbell's Lions are everything the Steelers aren't under Mike McCarthy",
+      "summary": "Even without a host of stars, Dan Campbell's Lions keep finding ways to win while the Steelers are proving why avoiding losing isn't the same as building a winner",
+      "url": "https://www.cbssports.com/nfl/news/six-lessons-nfl-week-15-dan-campbells-lions-steelers/",
+      "published_at": "2026-12-22T14:32:43Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "news",
+      "impact": "neutral",
+      "score_adjustment": 0,
+      "confidence": 0.88
+    },
+    {
+      "title": "How Patriots stunned Chiefs to regain playoff position; Michigan QB Bryce Underwood to enter transfer portal",
+      "summary": "Plus, we reseed the College Football Playoff field prior to the quarterfinals",
+      "url": "https://www.cbssports.com/nfl/news/how-patriots-stunned-chiefs-to-regain-playoff-position-michigan-qb-bryce-underwood-to-enter-transfer-portal/",
+      "published_at": "2026-12-22T13:58:15Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "news",
+      "impact": "neutral",
+      "score_adjustment": 0,
+      "confidence": 0.88
+    },
+    {
+      "title": "Steelers turn to Will Howard: What to know about former Ohio State star ahead of first NFL start",
+      "summary": "Will Howard will make his first NFL start against the Panthers after Mason Rudolph's injury",
+      "url": "https://www.cbssports.com/nfl/news/steelers-starting-qb-will-howard-what-to-know-first-nfl-start/",
+      "published_at": "2026-12-22T13:54:13Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "injury",
+      "impact": "watch",
+      "score_adjustment": -3,
+      "confidence": 0.88
+    },
+    {
+      "title": "NFL Week 16 picks and score predictions: Jets shock Patriots, Rams pull of Christmas stunner over Seahawks",
+      "summary": "John Breech makes his Week 16 NFL predictions, including a Christmas Day upset in Seattle, a playoff-clinching win for Chicago and a revenge victory for Buffalo",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-16-picks-score-predictions-jets-patriots-rams-christmas/",
+      "published_at": "2026-12-22T13:15:10Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "news",
+      "impact": "neutral",
+      "score_adjustment": 0,
+      "confidence": 0.88
+    },
     {
       "title": "NFL Week 15 grades for every team: Patriots earn 'A' for stunning win over Chiefs, Bengals fail badly",
       "summary": "The Panthers clinched the NFC South with a stunning blowout of the Bengals, while the Jaguars and Bills also secured division titles in Week 15",
@@ -78,30 +162,6 @@
       "category": "news",
       "impact": "neutral",
       "score_adjustment": 0,
-      "confidence": 0.88
-    },
-    {
-      "title": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Patriots vs. Chiefs Monday Night Football NFL Week 15",
-      "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades on Monday Night Football",
-      "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-for-patriots-vs-chiefs-monday-night-football-in-nfl-week-15/",
-      "published_at": "2026-12-22T00:36:11Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "news",
-      "impact": "neutral",
-      "score_adjustment": 0,
-      "confidence": 0.88
-    },
-    {
-      "title": "Amon-Ra St. Brown injury update: Lions star WR gets good news after tests conducted on ribs",
-      "summary": "St. Brown did not come out of the locker room with the team after halftime on Sunday",
-      "url": "https://www.cbssports.com/nfl/news/amon-ra-st-brown-injury-lions-rib-vikings/",
-      "published_at": "2026-12-21T23:21:23Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "injury",
-      "impact": "watch",
-      "score_adjustment": -3,
       "confidence": 0.88
     },
     {
@@ -265,66 +325,6 @@
       "summary": "Use the latest Polymarket promo code to make predictions for Lions vs. Vikings in NFL Week 15",
       "url": "https://www.cbssports.com/prediction/news/lions-vs-vikings-odds-picks-prediction-time-use-polymarket-promo-code-cbssports-for-25-bonus-on-snf/",
       "published_at": "2026-12-21T00:46:05Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "news",
-      "impact": "neutral",
-      "score_adjustment": 0,
-      "confidence": 0.88
-    },
-    {
-      "title": "Lions vs. Vikings odds, Sunday Night Football preview: Use best Kalshi promo code CBSSPORTS55 for $55 bonus",
-      "summary": "Here are the prediction markets available at Kalshi for Lions-Vikings SNF in NFL Week 15",
-      "url": "https://www.cbssports.com/prediction/news/lions-vs-vikings-odds-sunday-night-football-preview-use-best-kalshi-promo-code-cbssports55-55-bonus/",
-      "published_at": "2026-12-21T00:42:08Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "news",
-      "impact": "neutral",
-      "score_adjustment": 0,
-      "confidence": 0.88
-    },
-    {
-      "title": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Vikings-Lions, Sunday Night Football, NFL betting",
-      "summary": "Use the latest MGM promo code CBSSPORTS to get $1,500 in bonus bets if your first bet loses for NFL betting on Sunday",
-      "url": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-for-vikings-lions-sunday-night-football-nfl-betting/",
-      "published_at": "2026-12-21T00:37:38Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "news",
-      "impact": "neutral",
-      "score_adjustment": 0,
-      "confidence": 0.88
-    },
-    {
-      "title": "Best Kalshi promo code CBSSPORTS55: Earn $55 bonus for NFL Week 15, Lions vs. Vikings Sunday Night Football",
-      "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades on the NFC North Lions vs. Vikings showdown on Sunday Night Football in NFL Week 15",
-      "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-vikings-lions-sunday-night-football/",
-      "published_at": "2026-12-21T00:20:43Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "news",
-      "impact": "neutral",
-      "score_adjustment": 0,
-      "confidence": 0.88
-    },
-    {
-      "title": "Joe Milton injury update: Eagles QB has high ankle sprain, potentially ending his season",
-      "summary": "Milton, who didn't even start the season with the Eagles, made plenty of impressive plays amid trying circumstances",
-      "url": "https://www.cbssports.com/nfl/news/joe-milton-injury-update-eagles-qb-high-ankle-sprain/",
-      "published_at": "2026-12-21T00:16:51Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "injury",
-      "impact": "watch",
-      "score_adjustment": -3,
-      "confidence": 0.88
-    },
-    {
-      "title": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Lions-Vikings, Sunday Night Football predictions",
-      "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades during Sunday's NFL games",
-      "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-for-lions-vikings-sunday-night-football-predictions/",
-      "published_at": "2026-12-21T00:10:36Z",
       "source": "CBS Sports NFL",
       "source_confidence": 0.88,
       "category": "news",
