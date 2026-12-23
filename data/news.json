@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T02:20:48.581071Z",
+  "generated_at": "2026-12-23T11:29:02.501564Z",
   "lookback_days": 7,
   "article_count": 28,
   "sources": [
@@ -21,10 +21,22 @@
   ],
   "articles": [
     {
-      "title": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Arizona State-Washington, Thunder-Pistons",
-      "summary": "Use the latest MGM promo code CBSSPORTS to get $1,500 in bonus bets if your first bet loses for college football, NBA, NFL betting on Tuesday",
-      "url": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-arizona-state-washington-thunder-pistons/",
-      "published_at": "2026-12-22T23:38:13Z",
+      "title": "NFL makes flex scheduling move for Week 17: 49ers booted out of Sunday night, two Saturday games announced",
+      "summary": "The NFL's best team just got flexed out of Sunday night",
+      "url": "https://www.cbssports.com/nfl/news/nfl-flex-scheduling-week-17-two-saturday-games-announced/",
+      "published_at": "2026-12-23T02:46:52Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "news",
+      "impact": "neutral",
+      "score_adjustment": 0,
+      "confidence": 0.88
+    },
+    {
+      "title": "NFL Week 16 picks and score predictions: Jets shock Patriots, Rams pull off Christmas stunner over Seahawks",
+      "summary": "John Breech makes his Week 16 NFL predictions, including a Christmas Day upset in Seattle, a playoff-clinching win for Chicago and a revenge victory for Buffalo",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-16-picks-score-predictions-jets-patriots-rams-christmas/",
+      "published_at": "2026-12-23T02:34:15Z",
       "source": "CBS Sports NFL",
       "source_confidence": 0.88,
       "category": "news",
@@ -69,18 +81,6 @@
       "confidence": 0.88
     },
     {
-      "title": "NFL Week 16 picks and score predictions: Jets shock Patriots, Rams pull off Christmas stunner over Seahawks",
-      "summary": "John Breech makes his Week 16 NFL predictions, including a Christmas Day upset in Seattle, a playoff-clinching win for Chicago and a revenge victory for Buffalo",
-      "url": "https://www.cbssports.com/nfl/news/nfl-week-16-picks-score-predictions-jets-patriots-rams-christmas/",
-      "published_at": "2026-12-22T17:13:45Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "news",
-      "impact": "neutral",
-      "score_adjustment": 0,
-      "confidence": 0.88
-    },
-    {
       "title": "Daniel Jones gets another NFL chance as Falcons make surprising QB switch",
       "summary": "Jones will become Atlanta's fourth starting quarterback this season, replacing Andy Dalton",
       "url": "https://www.cbssports.com/nfl/news/daniel-jones-falcons-starting-qb-switch-2026/",
@@ -90,18 +90,6 @@
       "category": "role",
       "impact": "positive",
       "score_adjustment": 4,
-      "confidence": 0.88
-    },
-    {
-      "title": "NFL makes flex scheduling move for Week 17: 49ers booted out of Sunday night, two Saturday games announced",
-      "summary": "The NFL's best team just got flexed out of Sunday night",
-      "url": "https://www.cbssports.com/nfl/news/nfl-flex-scheduling-week-17-two-saturday-games-announced/",
-      "published_at": "2026-12-22T16:58:45Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "news",
-      "impact": "neutral",
-      "score_adjustment": 0,
       "confidence": 0.88
     },
     {
@@ -354,6 +342,18 @@
       "category": "injury",
       "impact": "watch",
       "score_adjustment": -3,
+      "confidence": 0.88
+    },
+    {
+      "title": "Cowboys legend Michael Irvin offers to pitch in 'personal money' to hire away Bill Belichick",
+      "summary": "The Pro Football Hall of Famer wants to bring UNC's coach to Dallas",
+      "url": "https://www.cbssports.com/nfl/news/cowboys-coaching-michael-irvin-offers-to-pitch-in-personal-money-bill-belichick/",
+      "published_at": "2026-12-21T15:34:36Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "news",
+      "impact": "neutral",
+      "score_adjustment": 0,
       "confidence": 0.88
     }
   ]
