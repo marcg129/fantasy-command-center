@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T21:28:28.009576Z",
+  "generated_at": "2026-12-23T02:20:48.581071Z",
   "lookback_days": 7,
   "article_count": 28,
   "sources": [
@@ -20,6 +20,18 @@
     }
   ],
   "articles": [
+    {
+      "title": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Arizona State-Washington, Thunder-Pistons",
+      "summary": "Use the latest MGM promo code CBSSPORTS to get $1,500 in bonus bets if your first bet loses for college football, NBA, NFL betting on Tuesday",
+      "url": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-arizona-state-washington-thunder-pistons/",
+      "published_at": "2026-12-22T23:38:13Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "news",
+      "impact": "neutral",
+      "score_adjustment": 0,
+      "confidence": 0.88
+    },
     {
       "title": "Ravens WR Rashod Bateman placed on NFL exempt list following domestic violence indictment",
       "summary": "Bateman is barred from Ravens games and team activities after being indicted on charges stemming from an alleged incident involving the mother of his child",
@@ -109,18 +121,6 @@
       "summary": "Jerry Jones appears to be losing patience with Brian Schottenheimer, but his apparent vision for the Cowboys' next coaching hire could create even bigger problems",
       "url": "https://www.cbssports.com/nfl/news/dallas-cowboys-coach-jerry-jones-brian-schottenheimers/",
       "published_at": "2026-12-22T16:14:51Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "news",
-      "impact": "neutral",
-      "score_adjustment": 0,
-      "confidence": 0.88
-    },
-    {
-      "title": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Arizona State-Washington, Pistons-Thunder",
-      "summary": "Use the latest MGM promo code CBSSPORTS to get $1,500 in bonus bets if your first bet loses for college football, NBA, NFL betting on Tuesday",
-      "url": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-arizona-state-washington-pistons-thunder/",
-      "published_at": "2026-12-22T15:31:13Z",
       "source": "CBS Sports NFL",
       "source_confidence": 0.88,
       "category": "news",
