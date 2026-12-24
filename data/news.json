@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-23T18:59:25.884785Z",
+  "generated_at": "2026-12-24T00:22:15.734609Z",
   "lookback_days": 7,
-  "article_count": 26,
+  "article_count": 28,
   "sources": [
     {
       "source": "CBS Sports NFL",
@@ -20,6 +20,30 @@
     }
   ],
   "articles": [
+    {
+      "title": "Eagles' Saquon Barkley out for season as injury-plagued year comes to disappointing end",
+      "summary": "The Eagles are shutting down their star running back after multiple stingers derailed what became one of the least productive seasons of his career",
+      "url": "https://www.cbssports.com/nfl/news/eagles-saquon-barkley-out-for-season-injury-2026/",
+      "published_at": "2026-12-23T21:28:40Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "injury",
+      "impact": "watch",
+      "score_adjustment": -3,
+      "confidence": 0.88
+    },
+    {
+      "title": "Agent's Take: The Machiavellian approach Lamar Jackson should take on his contract negotiations",
+      "summary": "Jackson has almost all of the leverage entering this offseason, and he should use it to his advantage",
+      "url": "https://www.cbssports.com/nfl/news/agents-take-lamar-jackson-baltimore-ravens-contract-negotations-2027/",
+      "published_at": "2026-12-23T19:14:03Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "news",
+      "impact": "neutral",
+      "score_adjustment": 0,
+      "confidence": 0.88
+    },
     {
       "title": "Naughty or Nice? Sorting projected playoff teams by Super Bowl chances, with tough call on Chiefs and Lions",
       "summary": "Kansas City and Detroit are seemingly headed in opposite directions, but where do they land on these lists?",
