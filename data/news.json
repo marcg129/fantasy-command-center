@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-24T17:15:46.859601Z",
+  "generated_at": "2026-12-24T22:55:36.027611Z",
   "lookback_days": 7,
-  "article_count": 27,
+  "article_count": 28,
   "sources": [
     {
       "source": "CBS Sports NFL",
@@ -21,10 +21,70 @@
   ],
   "articles": [
     {
-      "title": "Bears vs. Packers prediction: NFC North rivals battle on Christmas with major playoff implications",
-      "summary": "How to watch and a full preview ahead of the Christmas Day matchup",
-      "url": "https://www.cbssports.com/nfl/news/bears-vs-packers-prediction-how-to-watch-christmas-game/",
-      "published_at": "2026-12-24T16:08:32Z",
+      "title": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Texans-Eagles, UNLV-San Diego State on Christmas Eve",
+      "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades on Thursday's top games",
+      "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-for-texans-eagles-unlv-san-diego-state-christmas-eve/",
+      "published_at": "2026-12-24T22:12:02Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "news",
+      "impact": "neutral",
+      "score_adjustment": 0,
+      "confidence": 0.88
+    },
+    {
+      "title": "NFL odds, picks, predictions: Week 16 parlays for favorites, underdogs includes Jaguars, Chiefs",
+      "summary": "SportsLine football expert Mike Tierney gives out his top Week 16 NFL parlays",
+      "url": "https://www.cbssports.com/betting/news/nfl-odds-picks-predictions-week-16-parlays-for-favorites-underdogs-includes-jaguars-chiefs/",
+      "published_at": "2026-12-24T21:55:53Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "news",
+      "impact": "neutral",
+      "score_adjustment": 0,
+      "confidence": 0.88
+    },
+    {
+      "title": "Trevor Lawrence status: Jaguars QB clears concussion protocol, to start vs. Cowboys on 'Sunday Night Football'",
+      "summary": "Lawrence missed a Week 15 win over the Texans after but said Thursday he's 'feeling great now'",
+      "url": "https://www.cbssports.com/nfl/news/trevor-lawrence-jaguars-qb-concussion-protocol-start-vs-cowboys-sunday-night/",
+      "published_at": "2026-12-24T20:42:15Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "availability",
+      "impact": "negative",
+      "score_adjustment": -6,
+      "confidence": 0.88
+    },
+    {
+      "title": "Alex Singleton injury: Broncos LB, NFL's leading tackler out until playoffs after ankle surgery, per report",
+      "summary": "Denver will be without one of its defensive leaders for the foreseeable future",
+      "url": "https://www.cbssports.com/nfl/news/alex-singleton-injury-broncos-lb-leading-tackler-out-playoffs-ankle-surgery-report/",
+      "published_at": "2026-12-24T19:16:38Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "availability",
+      "impact": "negative",
+      "score_adjustment": -10,
+      "confidence": 0.88
+    },
+    {
+      "title": "NFL Christmas predictions for all 3 games, plus playoff clinching scenarios and Week 16 picks",
+      "summary": "Here's everything you need to know about the NFL for Dec. 24",
+      "url": "https://www.cbssports.com/nfl/news/nfl-christmas-picks-playoff-clinching-scenarios-week-16-picks/",
+      "published_at": "2026-12-24T18:56:29Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "news",
+      "impact": "neutral",
+      "score_adjustment": 0,
+      "confidence": 0.88
+    },
+    {
+      "title": "Bucky Irving update: Bucs RB hints at possible return on Instagram after deleting several posts",
+      "summary": "The Bucs have been more optimistic this week about a possible return as the team works to support his mental health",
+      "url": "https://www.cbssports.com/nfl/news/bucky-irving-update-retirement-instagram-buccaneers-hints-at-possible-return/",
+      "published_at": "2026-12-24T17:32:52Z",
       "source": "CBS Sports NFL",
       "source_confidence": 0.88,
       "category": "news",
@@ -37,30 +97,6 @@
       "summary": "The Chiefs are looking to bounce back from Monday's upset, and the 49ers can make another statement in this Super Bowl rematch",
       "url": "https://www.cbssports.com/nfl/news/chiefs-49ers-10-storylines-to-watch-patrick-mahomes-brock-purdy/",
       "published_at": "2026-12-24T15:26:49Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "news",
-      "impact": "neutral",
-      "score_adjustment": 0,
-      "confidence": 0.88
-    },
-    {
-      "title": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Texans-Eagles, UNLV-San Diego State on Christmas Eve",
-      "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades on Thursday's top games",
-      "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-texans-eagles-unlv-san-diego-state-christmas-eve/",
-      "published_at": "2026-12-24T15:13:20Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "news",
-      "impact": "neutral",
-      "score_adjustment": 0,
-      "confidence": 0.88
-    },
-    {
-      "title": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Eagles vs. Texans on Thursday Night Football",
-      "summary": "Use the latest MGM promo code CBSSPORTS to get $1,500 in bonus bets if your first bet loses for Texans vs. Eagles betting on Thursday Night Football on Christmas Eve",
-      "url": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-eagles-texans-thursday-night-football/",
-      "published_at": "2026-12-24T14:43:58Z",
       "source": "CBS Sports NFL",
       "source_confidence": 0.88,
       "category": "news",
@@ -318,30 +354,6 @@
       "category": "news",
       "impact": "neutral",
       "score_adjustment": 0,
-      "confidence": 0.88
-    },
-    {
-      "title": "Amon-Ra St. Brown injury update: Lions star WR gets good news after tests conducted on ribs",
-      "summary": "St. Brown did not come out of the locker room with the team after halftime on Sunday",
-      "url": "https://www.cbssports.com/nfl/news/amon-ra-st-brown-injury-lions-rib-vikings/",
-      "published_at": "2026-12-22T15:00:06Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "injury",
-      "impact": "watch",
-      "score_adjustment": -3,
-      "confidence": 0.88
-    },
-    {
-      "title": "Eagles to start Tanner McKee vs. Texans after Joe Milton III suffers ankle injury",
-      "summary": "The Eagles are making another quarterback change after Joe Milton III suffered an injury that could end his season, putting Tanner McKee back under center",
-      "url": "https://www.cbssports.com/nfl/news/eagles-qb-tanner-mckee-texans-joe-milton-injury/",
-      "published_at": "2026-12-22T14:42:16Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "injury",
-      "impact": "watch",
-      "score_adjustment": -3,
       "confidence": 0.88
     }
   ]
