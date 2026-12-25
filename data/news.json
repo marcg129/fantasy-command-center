@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-25T13:47:12.899365Z",
+  "generated_at": "2026-12-25T19:50:31.042724Z",
   "lookback_days": 7,
-  "article_count": 27,
+  "article_count": 25,
   "sources": [
     {
       "source": "CBS Sports NFL",
@@ -21,10 +21,10 @@
   ],
   "articles": [
     {
-      "title": "Bears vs. Packers prediction: NFC North rivals battle on Christmas with playoff implications",
-      "summary": "How to watch and a full preview ahead of the Christmas Day matchup",
-      "url": "https://www.cbssports.com/nfl/news/bears-vs-packers-prediction-how-to-watch-christmas-game/",
-      "published_at": "2026-12-25T12:59:20Z",
+      "title": "NFL Week 16 picks: Our experts face off on Packers at Bears, Bills at Broncos and more",
+      "summary": "CBS Sports writers Jordan Dajani and Jared Dubin predict this weekend's top games",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-16-picks-expert-picks-packers-bears-bills-broncos-more/",
+      "published_at": "2026-12-25T17:28:23Z",
       "source": "CBS Sports NFL",
       "source_confidence": 0.88,
       "category": "news",
@@ -33,10 +33,106 @@
       "confidence": 0.88
     },
     {
-      "title": "Bills vs. Broncos prediction, odds, where to watch: AFC's top seed on the line in Christmas Day showdown",
+      "title": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Packers-Bears, Bills-Broncos, NFL Christmas Day",
+      "summary": "Use the latest MGM promo code CBSSPORTS to get $1,500 in bonus bets if your first bet loses for NFL betting on Christmas Day",
+      "url": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-packers-bears-bills-broncos-nfl-christmas-day/",
+      "published_at": "2026-12-25T17:16:11Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "news",
+      "impact": "neutral",
+      "score_adjustment": 0,
+      "confidence": 0.88
+    },
+    {
+      "title": "Best Kalshi promo code CBSSPORTS55: Earn $55 bonus for Packers vs. Bears, NFL Christmas Day, Week 16",
+      "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades on the NFC North Christmas Day showdown between the Packers and Bears",
+      "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-55-bonus-packers-vs-bears-nfl-christmas-day-week-16/",
+      "published_at": "2026-12-25T17:10:04Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "news",
+      "impact": "neutral",
+      "score_adjustment": 0,
+      "confidence": 0.88
+    },
+    {
+      "title": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Packers-Bears, Bills-Broncos, Seahawks-Rams, NFL",
+      "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades on Christmas Day games",
+      "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-packers-bears-bills-broncos-seahawks-rams-nfl/",
+      "published_at": "2026-12-25T17:07:37Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "news",
+      "impact": "neutral",
+      "score_adjustment": 0,
+      "confidence": 0.88
+    },
+    {
+      "title": "Week 16 NFL odds, lines, totals, spreads for every game, including Bears-Packers, Seahawks-Rams, and more",
+      "summary": "Check out the latest Week 16 NFL odds, spreads, moneylines and totals for every game",
+      "url": "https://www.cbssports.com/betting/news/week-16-nfl-betting-lines-odds-totals-spreads/",
+      "published_at": "2026-12-25T15:41:09Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "news",
+      "impact": "neutral",
+      "score_adjustment": 0,
+      "confidence": 0.88
+    },
+    {
+      "title": "Seahawks vs. Rams prediction: Can Los Angeles stay alive in NFC playoff race?",
+      "summary": "Seattle looks to protect its hold on the NFC's final playoff spot as Los Angeles arrives on Christmas Day with a chance to shake up the postseason race",
+      "url": "https://www.cbssports.com/nfl/news/seahawks-vs-rams-where-to-watch-tv-channel-streaming-prediction-christmas/",
+      "published_at": "2026-12-25T14:30:47Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "news",
+      "impact": "neutral",
+      "score_adjustment": 0,
+      "confidence": 0.88
+    },
+    {
+      "title": "Bills vs. Broncos prediction: AFC's top seed on the line in Christmas Day showdown",
       "summary": "Josh Allen and the Bills look to maintain their grip on the AFC's top seed against Bo Nix and a surging Broncos team on Christmas Day",
       "url": "https://www.cbssports.com/nfl/news/bills-vs-broncos-prediction-odds-where-to-watch-christmas-nfl-schedule/",
-      "published_at": "2026-12-25T00:42:40Z",
+      "published_at": "2026-12-25T14:28:57Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "news",
+      "impact": "neutral",
+      "score_adjustment": 0,
+      "confidence": 0.88
+    },
+    {
+      "title": "NFL Week 16 odds, predictions, expert picks: Can Chiefs upset 49ers? Will Giants clinch NFC East?",
+      "summary": "CBSSports.com and SportsLine break down every single NFL game in Week 16",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-16-odds-predictions-expert-picks-chiefs-upset-49ers-giants-clinch-nfc-east/",
+      "published_at": "2026-12-25T14:04:23Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "news",
+      "impact": "neutral",
+      "score_adjustment": 0,
+      "confidence": 0.88
+    },
+    {
+      "title": "NFL Week 16 picks, odds: Best best for Christmas, including Josh Allen's revenge game",
+      "summary": "Josh Allen and the Bills look to avenge last year's playoff heartbreak against Denver, while the Seahawks and Rams clash in another Christmas showdown",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-16-picks-odds-best-best-christmas/",
+      "published_at": "2026-12-25T13:57:46Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "news",
+      "impact": "neutral",
+      "score_adjustment": 0,
+      "confidence": 0.88
+    },
+    {
+      "title": "Bears vs. Packers prediction: NFC North rivals battle on Christmas with playoff implications",
+      "summary": "How to watch and a full preview ahead of the Christmas Day matchup",
+      "url": "https://www.cbssports.com/nfl/news/bears-vs-packers-prediction-how-to-watch-christmas-game/",
+      "published_at": "2026-12-25T12:59:20Z",
       "source": "CBS Sports NFL",
       "source_confidence": 0.88,
       "category": "news",
@@ -66,18 +162,6 @@
       "category": "availability",
       "impact": "negative",
       "score_adjustment": -10,
-      "confidence": 0.88
-    },
-    {
-      "title": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Texans-Eagles, UNLV-San Diego State on Christmas Eve",
-      "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades on Thursday's top games",
-      "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-for-texans-eagles-unlv-san-diego-state-christmas-eve/",
-      "published_at": "2026-12-24T22:12:02Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "news",
-      "impact": "neutral",
-      "score_adjustment": 0,
       "confidence": 0.88
     },
     {
@@ -165,18 +249,6 @@
       "confidence": 0.88
     },
     {
-      "title": "Seahawks vs. Rams where to watch: TV channel, streaming, prediction for Christmas showdown",
-      "summary": "Seattle looks to protect its hold on the NFC's final playoff spot as Los Angeles arrives on Christmas Day with a chance to shake up the postseason race",
-      "url": "https://www.cbssports.com/nfl/news/seahawks-vs-rams-where-to-watch-tv-channel-streaming-prediction-christmas/",
-      "published_at": "2026-12-24T14:16:13Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "news",
-      "impact": "neutral",
-      "score_adjustment": 0,
-      "confidence": 0.88
-    },
-    {
       "title": "NFL expert picks for 49ers-Chiefs, loaded Week 16; Christmas wish lists for NBA, MLB teams",
       "summary": "Plus, Tom Fornelli knows who's been naughty or nice in the sports world",
       "url": "https://www.cbssports.com/nfl/news/nfl-expert-picks-for-49ers-chiefs-loaded-week-16-christmas-wish-lists-for-nba-mlb-teams/",
@@ -193,18 +265,6 @@
       "summary": "Jackson has almost all of the leverage entering this offseason, and he should use it to his advantage",
       "url": "https://www.cbssports.com/nfl/news/agents-take-lamar-jackson-baltimore-ravens-contract-negotations-2027/",
       "published_at": "2026-12-24T13:15:36Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "news",
-      "impact": "neutral",
-      "score_adjustment": 0,
-      "confidence": 0.88
-    },
-    {
-      "title": "NFL Week 16 picks: Our experts face off on Texans at Eagles, Packers at Bears, Bills and Broncos and more",
-      "summary": "CBS Sports writers Jordan Dajani and Jared Dubin predict this weekend's top games",
-      "url": "https://www.cbssports.com/nfl/news/nfl-week-16-picks-expert-picks-packers-bears-bills-broncos-more/",
-      "published_at": "2026-12-24T12:53:37Z",
       "source": "CBS Sports NFL",
       "source_confidence": 0.88,
       "category": "news",
@@ -237,18 +297,6 @@
       "confidence": 0.88
     },
     {
-      "title": "Naughty or Nice? Sorting projected playoff teams by Super Bowl chances, with tough call on Chiefs and Lions",
-      "summary": "Kansas City and Detroit are seemingly headed in opposite directions, but where do they land on these lists?",
-      "url": "https://www.cbssports.com/nfl/news/naughty-or-nice-projected-playoff-teams-super-bowl-chances/",
-      "published_at": "2026-12-23T16:17:51Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "news",
-      "impact": "neutral",
-      "score_adjustment": 0,
-      "confidence": 0.88
-    },
-    {
       "title": "Predicting full 14-team NFL playoff field heading into Week 16: Patriots sneak in, Lions win NFC North",
       "summary": "With three weeks remaining in the regular season, our computer model projects all 14 playoff teams, every postseason matchup and the winner of Super Bowl LXI",
       "url": "https://www.cbssports.com/nfl/news/nfl-playoff-picturepredicting-full-14-team-nfl-playoff-field-week-16/",
@@ -265,78 +313,6 @@
       "summary": "Plus, Cleveland and Arizona are ripe to pick up surprising road wins",
       "url": "https://www.cbssports.com/nfl/news/nfl-week-16-upset-picks-best-bets-broncos-patriots/",
       "published_at": "2026-12-23T14:20:51Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "news",
-      "impact": "neutral",
-      "score_adjustment": 0,
-      "confidence": 0.88
-    },
-    {
-      "title": "Prisco's Week 16 NFL picks: Bears, Bills and Seahawks all win close games on Christmas",
-      "summary": "Pete Prisco reveals all of his Week 16 picks, including the Patriots to top the Jets on the road",
-      "url": "https://www.cbssports.com/nfl/news/priscos-week-16-nfl-picks-odds-predictions/",
-      "published_at": "2026-12-23T13:57:15Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "news",
-      "impact": "neutral",
-      "score_adjustment": 0,
-      "confidence": 0.88
-    },
-    {
-      "title": "AFC playoff picture: Ranking wild card contenders in Week 16 after Patriots stun Chiefs",
-      "summary": "The difference between the No. 5 seed and the first team out is minuscule",
-      "url": "https://www.cbssports.com/nfl/news/afc-playoff-picture-ranking-wild-card-contenders-week-16/",
-      "published_at": "2026-12-23T12:42:10Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "news",
-      "impact": "neutral",
-      "score_adjustment": 0,
-      "confidence": 0.88
-    },
-    {
-      "title": "Week 16 Super Bowl stock report: Lions become complete team, Bengals go cold in tight division races",
-      "summary": "We assess the NFL title race after Week 15 and identify four upcoming games that could reshape the Super Bowl picture",
-      "url": "https://www.cbssports.com/nfl/news/nfl-week-16-super-bowl-stock-report-lions-bengals-division-races/",
-      "published_at": "2026-12-23T12:40:04Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "news",
-      "impact": "neutral",
-      "score_adjustment": 0,
-      "confidence": 0.88
-    },
-    {
-      "title": "Ravens WR Rashod Bateman placed on NFL exempt list following domestic violence indictment",
-      "summary": "Bateman is barred from Ravens games and team activities after being indicted on charges stemming from an alleged incident involving the mother of his child",
-      "url": "https://www.cbssports.com/nfl/news/ravens-wr-rashod-bateman-nfl-exempt-list-domestic-violence-indictment/",
-      "published_at": "2026-12-22T19:58:47Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "news",
-      "impact": "neutral",
-      "score_adjustment": 0,
-      "confidence": 0.88
-    },
-    {
-      "title": "When tanking goes wrong: How the Chargers-Dolphins winner could win again at the 2027 NFL Draft",
-      "summary": "History is littered with teams that won meaningless games and landed franchise-changing players.",
-      "url": "https://www.cbssports.com/nfl/news/when-tanking-goes-wrong-chargers-dolphins-2027-nfl-draft/",
-      "published_at": "2026-12-22T19:42:51Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "news",
-      "impact": "neutral",
-      "score_adjustment": 0,
-      "confidence": 0.88
-    },
-    {
-      "title": "NFL playoff clinching scenarios for Week 16: Five teams can punch postseason, here are all 14 scenarios",
-      "summary": "The Bears, Lions, Vikings, Giants and Broncos can all clinch playoff berths in Week 16, while the Bills and 49ers have a chance to secure home-field advantage throughout the postseason",
-      "url": "https://www.cbssports.com/nfl/news/nfl-playoff-clinching-scenarios-week-16-2026-scenarios/",
-      "published_at": "2026-12-22T19:15:50Z",
       "source": "CBS Sports NFL",
       "source_confidence": 0.88,
       "category": "news",
