@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T06:00:05.956584Z",
+  "generated_at": "2026-12-25T13:47:12.899365Z",
   "lookback_days": 7,
   "article_count": 27,
   "sources": [
@@ -20,6 +20,18 @@
     }
   ],
   "articles": [
+    {
+      "title": "Bears vs. Packers prediction: NFC North rivals battle on Christmas with playoff implications",
+      "summary": "How to watch and a full preview ahead of the Christmas Day matchup",
+      "url": "https://www.cbssports.com/nfl/news/bears-vs-packers-prediction-how-to-watch-christmas-game/",
+      "published_at": "2026-12-25T12:59:20Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "news",
+      "impact": "neutral",
+      "score_adjustment": 0,
+      "confidence": 0.88
+    },
     {
       "title": "Bills vs. Broncos prediction, odds, where to watch: AFC's top seed on the line in Christmas Day showdown",
       "summary": "Josh Allen and the Bills look to maintain their grip on the AFC's top seed against Bo Nix and a surging Broncos team on Christmas Day",
@@ -289,18 +301,6 @@
       "summary": "We assess the NFL title race after Week 15 and identify four upcoming games that could reshape the Super Bowl picture",
       "url": "https://www.cbssports.com/nfl/news/nfl-week-16-super-bowl-stock-report-lions-bengals-division-races/",
       "published_at": "2026-12-23T12:40:04Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "news",
-      "impact": "neutral",
-      "score_adjustment": 0,
-      "confidence": 0.88
-    },
-    {
-      "title": "NFL Week 16 picks and score predictions: Jets shock Patriots, Rams pull off Christmas stunner over Seahawks",
-      "summary": "John Breech makes his Week 16 NFL predictions, including a Christmas Day upset in Seattle, a playoff-clinching win for Chicago and a revenge victory for Buffalo",
-      "url": "https://www.cbssports.com/nfl/news/nfl-week-16-picks-score-predictions-jets-patriots-rams-christmas/",
-      "published_at": "2026-12-23T02:34:15Z",
       "source": "CBS Sports NFL",
       "source_confidence": 0.88,
       "category": "news",
