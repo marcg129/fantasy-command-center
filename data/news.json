@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T05:53:35.952836Z",
+  "generated_at": "2026-12-26T13:03:38.205848Z",
   "lookback_days": 7,
   "article_count": 27,
   "sources": [
@@ -20,6 +20,18 @@
     }
   ],
   "articles": [
+    {
+      "title": "NFL Week 16 odds, predictions, expert picks: Can Chiefs upset 49ers? Will Giants clinch NFC East?",
+      "summary": "CBSSports.com and SportsLine break down every single NFL game in Week 16",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-16-odds-predictions-expert-picks-chiefs-upset-49ers-giants-clinch-nfc-east/",
+      "published_at": "2026-12-26T06:35:29Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "news",
+      "impact": "neutral",
+      "score_adjustment": 0,
+      "confidence": 0.88
+    },
     {
       "title": "NFL Week 16 injuries: Jeremiyah Love to return, Cleveland defense facing injuries amid playoff push",
       "summary": "After some Christmas Eve and Christmas Day action, teams are gearing up for another full weekend of NFL action.",
@@ -145,18 +157,6 @@
       "summary": "Josh Allen and the Bills look to maintain their grip on the AFC's top seed against Bo Nix and a surging Broncos team on Christmas Day",
       "url": "https://www.cbssports.com/nfl/news/bills-vs-broncos-prediction-odds-where-to-watch-christmas-nfl-schedule/",
       "published_at": "2026-12-25T14:28:57Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "news",
-      "impact": "neutral",
-      "score_adjustment": 0,
-      "confidence": 0.88
-    },
-    {
-      "title": "NFL Week 16 odds, predictions, expert picks: Can Chiefs upset 49ers? Will Giants clinch NFC East?",
-      "summary": "CBSSports.com and SportsLine break down every single NFL game in Week 16",
-      "url": "https://www.cbssports.com/nfl/news/nfl-week-16-odds-predictions-expert-picks-chiefs-upset-49ers-giants-clinch-nfc-east/",
-      "published_at": "2026-12-25T14:04:23Z",
       "source": "CBS Sports NFL",
       "source_confidence": 0.88,
       "category": "news",
