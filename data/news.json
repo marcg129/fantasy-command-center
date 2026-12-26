@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-26T13:03:38.205848Z",
+  "generated_at": "2026-12-26T18:51:57.471725Z",
   "lookback_days": 7,
-  "article_count": 27,
+  "article_count": 26,
   "sources": [
     {
       "source": "CBS Sports NFL",
@@ -21,10 +21,58 @@
   ],
   "articles": [
     {
-      "title": "NFL Week 16 odds, predictions, expert picks: Can Chiefs upset 49ers? Will Giants clinch NFC East?",
+      "title": "Week 16 NFL odds, lines, totals, spreads for every game, including Bengals-Colts, Commanders-Vikings, and more",
+      "summary": "Check out the latest Week 16 NFL odds, spreads, moneylines and totals for every game",
+      "url": "https://www.cbssports.com/betting/news/week-16-nfl-betting-lines-odds-spreads-totals/",
+      "published_at": "2026-12-26T17:19:23Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "news",
+      "impact": "neutral",
+      "score_adjustment": 0,
+      "confidence": 0.88
+    },
+    {
+      "title": "Cowboys' game plan vs. Jaguars compromised? Brian Schottenheimer explains what really happened",
+      "summary": "Dallas hopes to snap a three-game losing streak against the Jacksonville Jaguars on Sunday night",
+      "url": "https://www.cbssports.com/nfl/news/cowboys-game-plan-vs-jaguars-compromised-brian-schottenheimer-explains-what-happened/",
+      "published_at": "2026-12-26T14:42:29Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "news",
+      "impact": "neutral",
+      "score_adjustment": 0,
+      "confidence": 0.88
+    },
+    {
+      "title": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Bengals-Colts, Commanders-Vikings, NFL Saturday",
+      "summary": "Use the latest MGM promo code CBSSPORTS to get $1,500 in bonus bets if your first bet loses for college football bowls, NFL betting on Saturday",
+      "url": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-bengals-colts-commanders-vikings-nfl-saturday/",
+      "published_at": "2026-12-26T14:15:44Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "news",
+      "impact": "neutral",
+      "score_adjustment": 0,
+      "confidence": 0.88
+    },
+    {
+      "title": "Prisco's Week 16 NFL picks: Vikings edge Commanders, Colts scare Bengals",
+      "summary": "Pete Prisco reveals all of his Week 16 picks, including the Patriots to top the Jets on the road",
+      "url": "https://www.cbssports.com/nfl/news/priscos-week-16-nfl-picks-odds-predictions/",
+      "published_at": "2026-12-26T14:06:19Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "news",
+      "impact": "neutral",
+      "score_adjustment": 0,
+      "confidence": 0.88
+    },
+    {
+      "title": "NFL Week 16 odds, predictions, expert picks: Can Commanders pull off upset? Can Chiefs beat 49ers?",
       "summary": "CBSSports.com and SportsLine break down every single NFL game in Week 16",
       "url": "https://www.cbssports.com/nfl/news/nfl-week-16-odds-predictions-expert-picks-chiefs-upset-49ers-giants-clinch-nfc-east/",
-      "published_at": "2026-12-26T06:35:29Z",
+      "published_at": "2026-12-26T14:03:19Z",
       "source": "CBS Sports NFL",
       "source_confidence": 0.88,
       "category": "news",
@@ -49,18 +97,6 @@
       "summary": "Use the latest Polymarket promo code to make predictions for Rams vs. Seahawks on Christmas Day in NFL Week 16",
       "url": "https://www.cbssports.com/prediction/news/rams-vs-seahawks-odds-nfl-christmas-day-predictions-use-polymarket-promo-code-cbssports-up-to-70-bonus/",
       "published_at": "2026-12-25T23:57:08Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "news",
-      "impact": "neutral",
-      "score_adjustment": 0,
-      "confidence": 0.88
-    },
-    {
-      "title": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Seahawks vs. Rams, NFL on Christmas Day",
-      "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades on Christmas Day games",
-      "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-seahawks-rams-nfl-christmas-day/",
-      "published_at": "2026-12-25T23:51:02Z",
       "source": "CBS Sports NFL",
       "source_confidence": 0.88,
       "category": "news",
@@ -121,18 +157,6 @@
       "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades on the NFC North Christmas Day showdown between the Packers and Bears",
       "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-55-bonus-packers-vs-bears-nfl-christmas-day-week-16/",
       "published_at": "2026-12-25T17:10:04Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "news",
-      "impact": "neutral",
-      "score_adjustment": 0,
-      "confidence": 0.88
-    },
-    {
-      "title": "Week 16 NFL odds, lines, totals, spreads for every game, including Bears-Packers, Seahawks-Rams, and more",
-      "summary": "Check out the latest Week 16 NFL odds, spreads, moneylines and totals for every game",
-      "url": "https://www.cbssports.com/betting/news/week-16-nfl-betting-lines-odds-totals-spreads/",
-      "published_at": "2026-12-25T15:41:09Z",
       "source": "CBS Sports NFL",
       "source_confidence": 0.88,
       "category": "news",
@@ -306,42 +330,6 @@
       "category": "news",
       "impact": "neutral",
       "score_adjustment": 0,
-      "confidence": 0.88
-    },
-    {
-      "title": "Agent's Take: The Machiavellian approach Lamar Jackson should take on his contract negotiations",
-      "summary": "Jackson has almost all of the leverage entering this offseason, and he should use it to his advantage",
-      "url": "https://www.cbssports.com/nfl/news/agents-take-lamar-jackson-baltimore-ravens-contract-negotations-2027/",
-      "published_at": "2026-12-24T13:15:36Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "news",
-      "impact": "neutral",
-      "score_adjustment": 0,
-      "confidence": 0.88
-    },
-    {
-      "title": "In NFL Week 16, it wouldn't shock me if ... Patriots move up in AFC playoff standings, Carson Beck stands tall",
-      "summary": "From a potential shakeup in the AFC playoff race to breakout performances from unexpected stars, Week 16 could deliver plenty of surprises",
-      "url": "https://www.cbssports.com/nfl/news/nfl-week-16-wouldnt-shock-me-if-patriots-move-up-carson-beck-stands-tall/",
-      "published_at": "2026-12-24T12:40:12Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "news",
-      "impact": "neutral",
-      "score_adjustment": 0,
-      "confidence": 0.88
-    },
-    {
-      "title": "Eagles' Saquon Barkley out for season as injury-plagued year comes to disappointing end",
-      "summary": "The Eagles are shutting down their star running back after multiple stingers derailed what became one of the least productive seasons of his career",
-      "url": "https://www.cbssports.com/nfl/news/eagles-saquon-barkley-out-for-season-injury-2026/",
-      "published_at": "2026-12-23T21:28:40Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "injury",
-      "impact": "watch",
-      "score_adjustment": -3,
       "confidence": 0.88
     }
   ]
