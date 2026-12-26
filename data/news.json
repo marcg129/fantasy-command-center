@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-26T18:51:57.471725Z",
+  "generated_at": "2026-12-26T23:40:13.173687Z",
   "lookback_days": 7,
-  "article_count": 26,
+  "article_count": 24,
   "sources": [
     {
       "source": "CBS Sports NFL",
@@ -21,6 +21,78 @@
   ],
   "articles": [
     {
+      "title": "Refs in Bills-Broncos game may have botched call on late Pat Bryant fumble that led to Buffalo's win",
+      "summary": "The Broncos' game-ending fumble might not have been a fumble at all",
+      "url": "https://www.cbssports.com/nfl/news/refs-bills-broncos-game-botched-call-late-pat-bryant-fumble/",
+      "published_at": "2026-12-26T23:20:43Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "news",
+      "impact": "neutral",
+      "score_adjustment": 0,
+      "confidence": 0.88
+    },
+    {
+      "title": "Kalshi promo code CBSSPORTS55: Claim $55 bonus for Bengals-Colts, Vikings-Commanders, NFL, UCF-Minnesota, CFB",
+      "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades on Saturday's college football and NFL games",
+      "url": "https://www.cbssports.com/prediction/news/kalshi-promo-code-cbssports55-claim-55-bonus-bengals-colts-vikings-commanders-nfl-ucf-minnesota-cfb/",
+      "published_at": "2026-12-26T20:40:11Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "news",
+      "impact": "neutral",
+      "score_adjustment": 0,
+      "confidence": 0.88
+    },
+    {
+      "title": "NFL playoff picture, standings: Bills inch closer to No. 1 seed, Bears and Lions punch tickets",
+      "summary": "A comprehensive look at all seven seeds in the AFC and NFC and the teams on the outside looking in",
+      "url": "https://www.cbssports.com/nfl/news/nfl-playoff-picture-standings-scenarios-week-16-2026/",
+      "published_at": "2026-12-26T20:19:45Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "news",
+      "impact": "neutral",
+      "score_adjustment": 0,
+      "confidence": 0.88
+    },
+    {
+      "title": "Overreactions from NFL Christmas Eve, Christmas Day games: It's now or never for Josh Allen and the Bills",
+      "summary": "Are the Rams the most disappointing team of 2026? Pat Bryant no longer 'the guy' in Denver?",
+      "url": "https://www.cbssports.com/nfl/news/overreactions-nfl-christmas-eve-christmas-day-games-josh-allen-bills/",
+      "published_at": "2026-12-26T19:42:15Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "news",
+      "impact": "neutral",
+      "score_adjustment": 0,
+      "confidence": 0.88
+    },
+    {
+      "title": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Bengals-Colts, Commanders-Vikings, NFL Week 16",
+      "summary": "Use the latest MGM promo code CBSSPORTS to get $1,500 in bonus bets if your first bet loses for college football bowls, NFL betting on Saturday",
+      "url": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-bengals-colts-commanders-vikings-nfl-week-16/",
+      "published_at": "2026-12-26T19:37:02Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "news",
+      "impact": "neutral",
+      "score_adjustment": 0,
+      "confidence": 0.88
+    },
+    {
+      "title": "Week 16 NFL player props: Five anytime TD bets to consider, including a shocking Derrick Henry price",
+      "summary": "Targeting value beyond the heavy favorites with smart plays on Derrick Henry, a surging Braelon Allen and Chris Olave facing Arizona's league-worst scoring defense",
+      "url": "https://www.cbssports.com/nfl/news/week-16-nfl-player-props-five-anytime-td-bets-derrick-henry/",
+      "published_at": "2026-12-26T18:49:16Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "news",
+      "impact": "neutral",
+      "score_adjustment": 0,
+      "confidence": 0.88
+    },
+    {
       "title": "Week 16 NFL odds, lines, totals, spreads for every game, including Bengals-Colts, Commanders-Vikings, and more",
       "summary": "Check out the latest Week 16 NFL odds, spreads, moneylines and totals for every game",
       "url": "https://www.cbssports.com/betting/news/week-16-nfl-betting-lines-odds-spreads-totals/",
@@ -37,18 +109,6 @@
       "summary": "Dallas hopes to snap a three-game losing streak against the Jacksonville Jaguars on Sunday night",
       "url": "https://www.cbssports.com/nfl/news/cowboys-game-plan-vs-jaguars-compromised-brian-schottenheimer-explains-what-happened/",
       "published_at": "2026-12-26T14:42:29Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "news",
-      "impact": "neutral",
-      "score_adjustment": 0,
-      "confidence": 0.88
-    },
-    {
-      "title": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Bengals-Colts, Commanders-Vikings, NFL Saturday",
-      "summary": "Use the latest MGM promo code CBSSPORTS to get $1,500 in bonus bets if your first bet loses for college football bowls, NFL betting on Saturday",
-      "url": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-bengals-colts-commanders-vikings-nfl-saturday/",
-      "published_at": "2026-12-26T14:15:44Z",
       "source": "CBS Sports NFL",
       "source_confidence": 0.88,
       "category": "news",
@@ -133,18 +193,6 @@
       "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades on Bills vs. Broncos on Christmas Day",
       "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-earn-55-bonus-bills-vs-broncos-nfl-week-16-christmas-day/",
       "published_at": "2026-12-25T20:00:11Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "news",
-      "impact": "neutral",
-      "score_adjustment": 0,
-      "confidence": 0.88
-    },
-    {
-      "title": "NFL Week 16 picks: Our experts face off on Packers at Bears, Bills at Broncos and more",
-      "summary": "CBS Sports writers Jordan Dajani and Jared Dubin predict this weekend's top games",
-      "url": "https://www.cbssports.com/nfl/news/nfl-week-16-picks-expert-picks-packers-bears-bills-broncos-more/",
-      "published_at": "2026-12-25T17:28:23Z",
       "source": "CBS Sports NFL",
       "source_confidence": 0.88,
       "category": "news",
@@ -258,78 +306,6 @@
       "category": "availability",
       "impact": "negative",
       "score_adjustment": -6,
-      "confidence": 0.88
-    },
-    {
-      "title": "Alex Singleton injury: Broncos LB, NFL's leading tackler out until playoffs after ankle surgery, per report",
-      "summary": "Denver will be without one of its defensive leaders for the foreseeable future",
-      "url": "https://www.cbssports.com/nfl/news/alex-singleton-injury-broncos-lb-leading-tackler-out-playoffs-ankle-surgery-report/",
-      "published_at": "2026-12-24T19:16:38Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "availability",
-      "impact": "negative",
-      "score_adjustment": -10,
-      "confidence": 0.88
-    },
-    {
-      "title": "NFL Christmas predictions for all 3 games, plus playoff clinching scenarios and Week 16 picks",
-      "summary": "Here's everything you need to know about the NFL for Dec. 24",
-      "url": "https://www.cbssports.com/nfl/news/nfl-christmas-picks-playoff-clinching-scenarios-week-16-picks/",
-      "published_at": "2026-12-24T18:56:29Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "news",
-      "impact": "neutral",
-      "score_adjustment": 0,
-      "confidence": 0.88
-    },
-    {
-      "title": "Bucky Irving update: Bucs RB hints at possible return on Instagram after deleting several posts",
-      "summary": "The Bucs have been more optimistic this week about a possible return as the team works to support his mental health",
-      "url": "https://www.cbssports.com/nfl/news/bucky-irving-update-retirement-instagram-buccaneers-hints-at-possible-return/",
-      "published_at": "2026-12-24T17:32:52Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "news",
-      "impact": "neutral",
-      "score_adjustment": 0,
-      "confidence": 0.88
-    },
-    {
-      "title": "Patrick Mahomes vs. Brock Purdy: 10 storylines to watch as Chiefs host 49ers in battle of stars",
-      "summary": "The Chiefs are looking to bounce back from Monday's upset, and the 49ers can make another statement in this Super Bowl rematch",
-      "url": "https://www.cbssports.com/nfl/news/chiefs-49ers-10-storylines-to-watch-patrick-mahomes-brock-purdy/",
-      "published_at": "2026-12-24T15:26:49Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "news",
-      "impact": "neutral",
-      "score_adjustment": 0,
-      "confidence": 0.88
-    },
-    {
-      "title": "Eagles vs. Texans prediction: Will Houston or Philly snap three-game skid on Christmas Eve?",
-      "summary": "One team will end its losing streak on the Christmas edition of \"Thursday Night Football\"",
-      "url": "https://www.cbssports.com/nfl/news/eagles-vs-texans-prediction-how-to-watch-preview-odds-spread/",
-      "published_at": "2026-12-24T14:39:38Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "news",
-      "impact": "neutral",
-      "score_adjustment": 0,
-      "confidence": 0.88
-    },
-    {
-      "title": "NFL expert picks for 49ers-Chiefs, loaded Week 16; Christmas wish lists for NBA, MLB teams",
-      "summary": "Plus, Tom Fornelli knows who's been naughty or nice in the sports world",
-      "url": "https://www.cbssports.com/nfl/news/nfl-expert-picks-for-49ers-chiefs-loaded-week-16-christmas-wish-lists-for-nba-mlb-teams/",
-      "published_at": "2026-12-24T14:13:22Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "news",
-      "impact": "neutral",
-      "score_adjustment": 0,
       "confidence": 0.88
     }
   ]
