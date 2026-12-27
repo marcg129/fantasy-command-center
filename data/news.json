@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T05:45:41.373581Z",
+  "generated_at": "2026-12-27T13:17:28.770018Z",
   "lookback_days": 7,
   "article_count": 24,
   "sources": [
@@ -20,6 +20,42 @@
     }
   ],
   "articles": [
+    {
+      "title": "Panthers vs. Steelers odds, Week 16 NFL predictions: Use best Kalshi promo code CBSSPORTS55 for $55 bonus",
+      "summary": "We'll go through the latest prediction markets available at Kalshi for Panthers vs. Steelers in Week 16",
+      "url": "https://www.cbssports.com/prediction/news/panthers-vs-steelers-odds-week-16-nfl-predictions-use-best-kalshi-promo-code-cbssports55-for-55-bonus/",
+      "published_at": "2026-12-27T11:15:07Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "news",
+      "impact": "neutral",
+      "score_adjustment": 0,
+      "confidence": 0.88
+    },
+    {
+      "title": "NFL Week 16 odds, predictions, expert picks: Panthers over Steelers? Can Chiefs beat 49ers?",
+      "summary": "CBSSports.com and SportsLine break down every single NFL game in Week 16",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-16-odds-predictions-expert-picks-chiefs-upset-49ers-giants-clinch-nfc-east/",
+      "published_at": "2026-12-27T11:00:27Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "news",
+      "impact": "neutral",
+      "score_adjustment": 0,
+      "confidence": 0.88
+    },
+    {
+      "title": "49ers vs. Chiefs odds, NFL Week 16 predictions: Use Polymarket promo code CBSSPORTS for up to $70 bonus",
+      "summary": "Use the latest Polymarket promo code to make predictions for 49ers vs. Chiefs in NFL Week 16 action",
+      "url": "https://www.cbssports.com/prediction/news/49ers-vs-chiefs-odds-nfl-week-16-predictions-use-polymarket-promo-code-cbssports-for-up-to-70-bonus/",
+      "published_at": "2026-12-27T11:00:25Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "news",
+      "impact": "neutral",
+      "score_adjustment": 0,
+      "confidence": 0.88
+    },
     {
       "title": "Prisco's Week 16 NFL picks: Chargers edge Dolphins, Browns over Ravens",
       "summary": "Pete Prisco reveals all of his Week 16 picks, including the Patriots to top the Jets on the road",
@@ -270,42 +306,6 @@
       "category": "availability",
       "impact": "negative",
       "score_adjustment": -6,
-      "confidence": 0.88
-    },
-    {
-      "title": "Alex Singleton injury: Broncos LB, NFL's leading tackler out until playoffs after ankle surgery, per report",
-      "summary": "Denver will be without one of its defensive leaders for the foreseeable future",
-      "url": "https://www.cbssports.com/nfl/news/alex-singleton-injury-broncos-lb-leading-tackler-out-playoffs-ankle-surgery-report/",
-      "published_at": "2026-12-24T19:16:38Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "availability",
-      "impact": "negative",
-      "score_adjustment": -10,
-      "confidence": 0.88
-    },
-    {
-      "title": "NFL Christmas predictions for all 3 games, plus playoff clinching scenarios and Week 16 picks",
-      "summary": "Here's everything you need to know about the NFL for Dec. 24",
-      "url": "https://www.cbssports.com/nfl/news/nfl-christmas-picks-playoff-clinching-scenarios-week-16-picks/",
-      "published_at": "2026-12-24T18:56:29Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "news",
-      "impact": "neutral",
-      "score_adjustment": 0,
-      "confidence": 0.88
-    },
-    {
-      "title": "Bucky Irving update: Bucs RB hints at possible return on Instagram after deleting several posts",
-      "summary": "The Bucs have been more optimistic this week about a possible return as the team works to support his mental health",
-      "url": "https://www.cbssports.com/nfl/news/bucky-irving-update-retirement-instagram-buccaneers-hints-at-possible-return/",
-      "published_at": "2026-12-24T17:32:52Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "news",
-      "impact": "neutral",
-      "score_adjustment": 0,
       "confidence": 0.88
     }
   ]
