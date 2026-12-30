@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T21:12:29.839059Z",
+  "generated_at": "2026-12-30T02:41:38.536058Z",
   "lookback_days": 7,
   "article_count": 28,
   "sources": [
@@ -20,6 +20,42 @@
     }
   ],
   "articles": [
+    {
+      "title": "Could Jaxson Dart return this season due to J.J. McCarthy's injury? John Harbaugh addresses QB's future",
+      "summary": "The team may also look into adding a veteran passer to the mix",
+      "url": "https://www.cbssports.com/nfl/news/could-jaxson-dart-return-for-giants-due-to-j-j-mccarthys-injury-john-harbaugh-speaks/",
+      "published_at": "2026-12-29T22:18:05Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "injury",
+      "impact": "watch",
+      "score_adjustment": -3,
+      "confidence": 0.88
+    },
+    {
+      "title": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Houston-Oregon, Heat-Mavericks, college football",
+      "summary": "Use the latest MGM promo code CBSSPORTS to get $1,500 in bonus bets if your first bet loses for college football, NBA, NFL betting on Tuesday",
+      "url": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-houston-oregon-heat-mavericks-college-football/",
+      "published_at": "2026-12-29T21:50:14Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "news",
+      "impact": "neutral",
+      "score_adjustment": 0,
+      "confidence": 0.88
+    },
+    {
+      "title": "Should Giants explore QB market? Aaron Rodgers, Tua Tagovailoa among possibilities after J.J. McCarthy injury",
+      "summary": "Jameis Winston will start New York's Week 17 matchup against Dallas",
+      "url": "https://www.cbssports.com/nfl/news/giants-explore-qb-market-aaron-rodgers-tua-tagovailoa-j-j-mccarthy-injury/",
+      "published_at": "2026-12-29T21:11:28Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "injury",
+      "impact": "watch",
+      "score_adjustment": -3,
+      "confidence": 0.88
+    },
     {
       "title": "Giants' JJ McCarthy suffers fractured thumb, will be out a few weeks, Jameis Winston to start vs. Cowboys",
       "summary": "The Giants will turn to Winston against the Cowboys after McCarthy fractured his thumb in Monday night's loss to the Lions",
@@ -42,18 +78,6 @@
       "category": "news",
       "impact": "neutral",
       "score_adjustment": 0,
-      "confidence": 0.88
-    },
-    {
-      "title": "Should Giants explore QB market? Aaron Rodgers, Tua Tagovailoa among possibilities after J.J. McCarthy injury",
-      "summary": "Jameis Winston will start New York's Week 17 matchup against Dallas",
-      "url": "https://www.cbssports.com/nfl/news/giants-explore-qb-market-aaron-rodgers-tua-tagovailoa-j-j-mccarthy-injury/",
-      "published_at": "2026-12-29T19:30:44Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "injury",
-      "impact": "watch",
-      "score_adjustment": -3,
       "confidence": 0.88
     },
     {
@@ -330,30 +354,6 @@
       "category": "injury",
       "impact": "watch",
       "score_adjustment": -3,
-      "confidence": 0.88
-    },
-    {
-      "title": "Problems in Pittsburgh: Are Steelers in worse shape than some of the NFL's worst teams?",
-      "summary": "An expensive roster, an ineffective offense and limited draft capital have Pittsburgh boxed in",
-      "url": "https://www.cbssports.com/nfl/news/problems-pittsburgh-are-steelers-worse-shape-than-nfls-worst-teams/",
-      "published_at": "2026-12-28T18:33:55Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "injury",
-      "impact": "watch",
-      "score_adjustment": -3,
-      "confidence": 0.88
-    },
-    {
-      "title": "Commanders to sign Jauan Jennings to practice squad amid NFC East race, per report",
-      "summary": "Jennings could play a role in determining which team clinches a postseason berth from the NFC East",
-      "url": "https://www.cbssports.com/nfl/news/commanders-to-sign-jauan-jennings-to-practice-squad-amid-nfc-east-race/",
-      "published_at": "2026-12-28T18:24:53Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "news",
-      "impact": "neutral",
-      "score_adjustment": 0,
       "confidence": 0.88
     }
   ]
