@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-30T02:41:38.536058Z",
+  "generated_at": "2026-12-30T11:53:13.240833Z",
   "lookback_days": 7,
-  "article_count": 28,
+  "article_count": 29,
   "sources": [
     {
       "source": "CBS Sports NFL",
@@ -30,18 +30,6 @@
       "category": "injury",
       "impact": "watch",
       "score_adjustment": -3,
-      "confidence": 0.88
-    },
-    {
-      "title": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Houston-Oregon, Heat-Mavericks, college football",
-      "summary": "Use the latest MGM promo code CBSSPORTS to get $1,500 in bonus bets if your first bet loses for college football, NBA, NFL betting on Tuesday",
-      "url": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-houston-oregon-heat-mavericks-college-football/",
-      "published_at": "2026-12-29T21:50:14Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "news",
-      "impact": "neutral",
-      "score_adjustment": 0,
       "confidence": 0.88
     },
     {
@@ -354,6 +342,30 @@
       "category": "injury",
       "impact": "watch",
       "score_adjustment": -3,
+      "confidence": 0.88
+    },
+    {
+      "title": "Problems in Pittsburgh: Are Steelers in worse shape than some of the NFL's worst teams?",
+      "summary": "An expensive roster, an ineffective offense and limited draft capital have Pittsburgh boxed in",
+      "url": "https://www.cbssports.com/nfl/news/problems-pittsburgh-are-steelers-worse-shape-than-nfls-worst-teams/",
+      "published_at": "2026-12-28T18:33:55Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "injury",
+      "impact": "watch",
+      "score_adjustment": -3,
+      "confidence": 0.88
+    },
+    {
+      "title": "Commanders to sign Jauan Jennings to practice squad amid NFC East race, per report",
+      "summary": "Jennings could play a role in determining which team clinches a postseason berth from the NFC East",
+      "url": "https://www.cbssports.com/nfl/news/commanders-to-sign-jauan-jennings-to-practice-squad-amid-nfc-east-race/",
+      "published_at": "2026-12-28T18:24:53Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "news",
+      "impact": "neutral",
+      "score_adjustment": 0,
       "confidence": 0.88
     }
   ]
