@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-31T01:02:42.877870Z",
+  "generated_at": "2026-12-31T09:26:38.342881Z",
   "lookback_days": 7,
-  "article_count": 31,
+  "article_count": 32,
   "sources": [
     {
       "source": "CBS Sports NFL",
@@ -20,6 +20,18 @@
     }
   ],
   "articles": [
+    {
+      "title": "2027 Pro Bowl rosters: 49ers and Bengals lead the way with a whopping 17 players combined",
+      "summary": "The full rosters for the 2027 Pro Bowl were revealed Wednesday",
+      "url": "https://www.cbssports.com/nfl/news/2027-pro-bowl-rosters-49ers-bills-lead-the-way-16-players-combined/",
+      "published_at": "2026-12-31T04:02:36Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "news",
+      "impact": "neutral",
+      "score_adjustment": 0,
+      "confidence": 0.88
+    },
     {
       "title": "NFL faces first-of-its-kind scheduling conundrum if these Week 17 scenarios play out",
       "summary": "The NFL definitely doesn't want this to happen entering the final week of the season",
@@ -42,18 +54,6 @@
       "category": "injury",
       "impact": "watch",
       "score_adjustment": -3,
-      "confidence": 0.88
-    },
-    {
-      "title": "Use BetMGM bonus code CBSSPORTS to get $1,500 in bonus bets for Utah vs. Miami, College Football Playoff",
-      "summary": "Use the latest MGM promo code CBSSPORTS to get $1,500 in bonus bets if your first bet loses for Utah vs. Miami College Football Playoff quarterfinal betting in the Fiesta Bowl on Wednesday",
-      "url": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-utah-vs-miami-college-football-playoff/",
-      "published_at": "2026-12-30T22:50:12Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "news",
-      "impact": "neutral",
-      "score_adjustment": 0,
       "confidence": 0.88
     },
     {
@@ -390,6 +390,18 @@
       "category": "news",
       "impact": "neutral",
       "score_adjustment": 0,
+      "confidence": 0.88
+    },
+    {
+      "title": "Lions WR Isaac TeSlaa benched for 'Monday Night Football' for violating team rules, per Dan Campbell",
+      "summary": "TeSlaa was a healthy scratch against New York despite not appearing on the injury report, and Campbell explained the decision after Detroit's win",
+      "url": "https://www.cbssports.com/nfl/news/lions-wr-isaac-teslaa-benched-violating-team-rules-dan-campbell/",
+      "published_at": "2026-12-29T14:10:43Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "injury",
+      "impact": "watch",
+      "score_adjustment": -3,
       "confidence": 0.88
     }
   ]
