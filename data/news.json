@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-31T17:54:25.135112Z",
+  "generated_at": "2026-12-31T23:37:07.071674Z",
   "lookback_days": 7,
-  "article_count": 28,
+  "article_count": 30,
   "sources": [
     {
       "source": "CBS Sports NFL",
@@ -20,6 +20,42 @@
     }
   ],
   "articles": [
+    {
+      "title": "Bengals vs. Ravens prediction: Can Baltimore play spoiler as Cincy hopes to clinch AFC North?",
+      "summary": "The Bengals can clinch the AFC North division title on \"Thursday Night Football,\" but the Ravens are coming off a surprise win against the Steelers",
+      "url": "https://www.cbssports.com/nfl/news/bengals-vs-ravens-prediction-spread-preview-how-to-watch/",
+      "published_at": "2026-12-31T22:33:36Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "news",
+      "impact": "neutral",
+      "score_adjustment": 0,
+      "confidence": 0.88
+    },
+    {
+      "title": "Falcons release former first-round pick James Pearce Jr. after team altercation, per reports",
+      "summary": "A fight at practice with Za'Darius Smith and an eight-game suspension to start the 2026 season abruptly ended the former first-round pick's tenure in Atlanta",
+      "url": "https://www.cbssports.com/nfl/news/falcons-release-rusher-james-pearce-jr-after-altercation/",
+      "published_at": "2026-12-31T19:00:13Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "news",
+      "impact": "neutral",
+      "score_adjustment": 0,
+      "confidence": 0.88
+    },
+    {
+      "title": "NFL on CBS breaks nearly 20-year-old record: Chiefs-49ers game becomes most-watched Sunday game in NFL history",
+      "summary": "More than 34 million viewers tuned in to see Kansas City's defense shut down Brock Purdy, eclipsing a regular-season benchmark set by the Patriots and Cowboys in 2007",
+      "url": "https://www.cbssports.com/nfl/news/cbs-breaks-nearly-20-year-old-record-chiefs-49ers-most-watched-sunday-game-history/",
+      "published_at": "2026-12-31T17:23:03Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "news",
+      "impact": "neutral",
+      "score_adjustment": 0,
+      "confidence": 0.88
+    },
     {
       "title": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Ravens-Bengals, Baylor-Mizzou, more on New Year's Eve",
       "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades on Thursday's games",
@@ -57,18 +93,6 @@
       "confidence": 0.88
     },
     {
-      "title": "Bengals vs. Ravens prediction: Can Baltimore play spoiler as Cincy hopes to clinch AFC North?",
-      "summary": "The Bengals can clinch the AFC North division title on \"Thursday Night Football,\" but the Ravens are coming off a surprise win against the Steelers",
-      "url": "https://www.cbssports.com/nfl/news/bengals-vs-ravens-prediction-spread-preview-how-to-watch/",
-      "published_at": "2026-12-31T14:54:23Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "news",
-      "impact": "neutral",
-      "score_adjustment": 0,
-      "confidence": 0.88
-    },
-    {
       "title": "NFL Week 17 picks: Experts split on Ravens at Bengals on 'TNF' and big Lions vs. Bears matchup",
       "summary": "CBS Sports writers Jordan Dajani and Jared Dubin predict this weekend's top games",
       "url": "https://www.cbssports.com/nfl/news/nfl-week-17-picks-experts-predictions-odds-ravens-at-bengals-tnf-lions-vs-bears/",
@@ -85,18 +109,6 @@
       "summary": "From more playoff jockeying to some standout performances, Week 17 has the chance to surprise us",
       "url": "https://www.cbssports.com/nfl/news/nfl-week-17-wouldnt-shock-me-rams-playoff-hopes-david-bailey-history/",
       "published_at": "2026-12-31T14:19:28Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "news",
-      "impact": "neutral",
-      "score_adjustment": 0,
-      "confidence": 0.88
-    },
-    {
-      "title": "Use BetMGM bonus code CBSSPORTS to get $1,500 in bonus bets for Bengals vs. Ravens on Thursday Night Football",
-      "summary": "Use the latest MGM promo code CBSSPORTS to get $1,500 in bonus bets if your first bet loses for Ravens vs. Bengals on Thursday Night Football",
-      "url": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-bengals-vs-ravens-thursday-night-football/",
-      "published_at": "2026-12-31T14:16:38Z",
       "source": "CBS Sports NFL",
       "source_confidence": 0.88,
       "category": "news",
@@ -354,6 +366,18 @@
       "category": "news",
       "impact": "neutral",
       "score_adjustment": 0,
+      "confidence": 0.88
+    },
+    {
+      "title": "Should Giants explore QB market? Aaron Rodgers, Tua Tagovailoa among possibilities after J.J. McCarthy injury",
+      "summary": "Jameis Winston will start New York's Week 17 matchup against Dallas",
+      "url": "https://www.cbssports.com/nfl/news/giants-explore-qb-market-aaron-rodgers-tua-tagovailoa-j-j-mccarthy-injury/",
+      "published_at": "2026-12-30T13:16:59Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "injury",
+      "impact": "watch",
+      "score_adjustment": -3,
       "confidence": 0.88
     }
   ]
