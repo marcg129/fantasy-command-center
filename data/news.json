@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-31T23:37:07.071674Z",
+  "generated_at": "2027-01-01T06:55:25.712113Z",
   "lookback_days": 7,
-  "article_count": 30,
+  "article_count": 29,
   "sources": [
     {
       "source": "CBS Sports NFL",
@@ -20,6 +20,78 @@
     }
   ],
   "articles": [
+    {
+      "title": "Derrick Henry's electric 'TNF' performance helps Ravens RB rewrite franchise, NFL record books",
+      "summary": "The numbers say that Henry stands among the greatest running backs of all time.",
+      "url": "https://www.cbssports.com/nfl/news/derrick-henry-ravens-tnf-performance-franchise-nfl-record-books/",
+      "published_at": "2027-01-01T05:31:21Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "news",
+      "impact": "neutral",
+      "score_adjustment": 0,
+      "confidence": 0.88
+    },
+    {
+      "title": "Best Kalshi promo code CBSSPORTS55: Earn $55 bonus for Ravens vs. Bengals, NFL Week 17 Thursday Night Football",
+      "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades on Thursday Night Football in NFL Week 17",
+      "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-earn-55-bonus-for-ravens-vs-bengals-nfl-week-17-thursday-night-football/",
+      "published_at": "2026-12-31T23:56:31Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "news",
+      "impact": "neutral",
+      "score_adjustment": 0,
+      "confidence": 0.88
+    },
+    {
+      "title": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Ravens-Bengals, Thursday Night Football predictions",
+      "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades on Thursday's games",
+      "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-bengals-ravens-thursday-night-football-predictions/",
+      "published_at": "2026-12-31T23:54:44Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "news",
+      "impact": "neutral",
+      "score_adjustment": 0,
+      "confidence": 0.88
+    },
+    {
+      "title": "49ers' Christian McCaffrey expected to miss Week 17 game against Eagles with kidney issue, per report",
+      "summary": "McCaffrey did not practice on Thursday because of the kidney problem",
+      "url": "https://www.cbssports.com/nfl/news/49ers-christian-mccaffrey-to-miss-week-17-game-kidney-issue/",
+      "published_at": "2026-12-31T23:38:32Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "availability",
+      "impact": "negative",
+      "score_adjustment": -6,
+      "confidence": 0.88
+    },
+    {
+      "title": "Bengals' Dalton Risner hospitalized after emergency knee surgery, ruled out vs. Ravens",
+      "summary": "The Bengals starter is reportedly on the road to recovery after undergoing emergency surgery",
+      "url": "https://www.cbssports.com/nfl/news/bengals-dalton-risner-hospitalized-knee-surgery-ravens/",
+      "published_at": "2026-12-31T23:18:58Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "availability",
+      "impact": "negative",
+      "score_adjustment": -10,
+      "confidence": 0.88
+    },
+    {
+      "title": "George Pickens' Cowboys future remains murky after contentious interview about benchings, behavior",
+      "summary": "After weeks of avoiding reporters, Pickens returned to the microphone with sharp responses, evasive answers and little interest in addressing the controversies surrounding him",
+      "url": "https://www.cbssports.com/nfl/news/george-pickens-cowboys-future-2026-interview/",
+      "published_at": "2026-12-31T23:15:04Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "news",
+      "impact": "neutral",
+      "score_adjustment": 0,
+      "confidence": 0.88
+    },
     {
       "title": "Bengals vs. Ravens prediction: Can Baltimore play spoiler as Cincy hopes to clinch AFC North?",
       "summary": "The Bengals can clinch the AFC North division title on \"Thursday Night Football,\" but the Ravens are coming off a surprise win against the Steelers",
@@ -49,18 +121,6 @@
       "summary": "More than 34 million viewers tuned in to see Kansas City's defense shut down Brock Purdy, eclipsing a regular-season benchmark set by the Patriots and Cowboys in 2007",
       "url": "https://www.cbssports.com/nfl/news/cbs-breaks-nearly-20-year-old-record-chiefs-49ers-most-watched-sunday-game-history/",
       "published_at": "2026-12-31T17:23:03Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "news",
-      "impact": "neutral",
-      "score_adjustment": 0,
-      "confidence": 0.88
-    },
-    {
-      "title": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Ravens-Bengals, Baylor-Mizzou, more on New Year's Eve",
-      "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades on Thursday's games",
-      "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-for-ravens-bengals-baylor-mizzou-more-on-new-years-eve/",
-      "published_at": "2026-12-31T17:18:23Z",
       "source": "CBS Sports NFL",
       "source_confidence": 0.88,
       "category": "news",
@@ -306,78 +366,6 @@
       "category": "news",
       "impact": "neutral",
       "score_adjustment": 0,
-      "confidence": 0.88
-    },
-    {
-      "title": "Micah Parsons on Aaron Rodgers-Steelers drama: 'If Aaron did it the right way, people would apologize more'",
-      "summary": "McCarthy's former player gives his opinion on the Rodgers-McCarthy breakup",
-      "url": "https://www.cbssports.com/nfl/news/micah-parsons-discusses-aaron-rodgers-steelers-drama-mike-mccarthy/",
-      "published_at": "2026-12-30T15:44:10Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "news",
-      "impact": "neutral",
-      "score_adjustment": 0,
-      "confidence": 0.88
-    },
-    {
-      "title": "Ben Johnson 'not happy' with Zaire Franklin's actions that led to Kyle Monangai's injury",
-      "summary": "Monangai suffered a sprained MCL and will miss 2-4 weeks, while the Packers linebacker faces a likely fine rather than a suspension for holding on after the whistle",
-      "url": "https://www.cbssports.com/nfl/news/bears-ben-johnson-not-happy-packers-zaire-franklin-kyle-monangai-injury/",
-      "published_at": "2026-12-30T15:01:47Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "availability",
-      "impact": "negative",
-      "score_adjustment": -6,
-      "confidence": 0.88
-    },
-    {
-      "title": "Upset alert for NFL Week 17: Can Jameis Winston propel Giants over Cowboys? Vikings vulnerable",
-      "summary": "Plus, more misery for the Mike McCarthy-led Steelers in Nashville",
-      "url": "https://www.cbssports.com/nfl/news/upset-alert-nfl-week-17-can-jameis-winston-propel-giants-vikings-vulnerable/",
-      "published_at": "2026-12-30T15:01:15Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "news",
-      "impact": "neutral",
-      "score_adjustment": 0,
-      "confidence": 0.88
-    },
-    {
-      "title": "Anthony Davis trade winners and losers; ranking top 10 NFL moments of 2026; CFP quarterfinal picks",
-      "summary": "Plus, looking back on the biggest QB matchups in CFP history ahead of Mensah vs. Dampier",
-      "url": "https://www.cbssports.com/nfl/news/anthony-davis-trade-winners-losers-ranking-nfl-moments-2026-cfp-quarterfinal-picks/",
-      "published_at": "2026-12-30T13:47:20Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "transaction",
-      "impact": "watch",
-      "score_adjustment": 0,
-      "confidence": 0.88
-    },
-    {
-      "title": "NFC playoff picture, wild-card race: Postseason hopes for Packers and Rams all but gone",
-      "summary": "With two weeks remaining, the NFC wild-card contenders are beginning to see their playoff road maps condense",
-      "url": "https://www.cbssports.com/nfl/news/nfc-playoff-picture-wild-card-race-postseason-hopes-for-packers-and-rams-all-but-gone/",
-      "published_at": "2026-12-30T13:31:30Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "news",
-      "impact": "neutral",
-      "score_adjustment": 0,
-      "confidence": 0.88
-    },
-    {
-      "title": "Should Giants explore QB market? Aaron Rodgers, Tua Tagovailoa among possibilities after J.J. McCarthy injury",
-      "summary": "Jameis Winston will start New York's Week 17 matchup against Dallas",
-      "url": "https://www.cbssports.com/nfl/news/giants-explore-qb-market-aaron-rodgers-tua-tagovailoa-j-j-mccarthy-injury/",
-      "published_at": "2026-12-30T13:16:59Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "injury",
-      "impact": "watch",
-      "score_adjustment": -3,
       "confidence": 0.88
     }
   ]
