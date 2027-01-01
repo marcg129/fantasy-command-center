@@ -1,7 +1,7 @@
 {
-  "generated_at": "2027-01-01T06:55:25.712113Z",
+  "generated_at": "2027-01-01T16:41:58.743570Z",
   "lookback_days": 7,
-  "article_count": 29,
+  "article_count": 27,
   "sources": [
     {
       "source": "CBS Sports NFL",
@@ -20,6 +20,54 @@
     }
   ],
   "articles": [
+    {
+      "title": "NFL Week 17 bold predictions: Bryce Young shreds Seahawks, Cowboys hold Giants to under 30 points",
+      "summary": "Seattle has held four former Super Bowl starters under 200 yards passing, while Dallas enters Sunday trying to snap an NFL record-tying streak of six straight games allowing 30-plus points",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-17-bold-predictions-bryce-young-shreds-seahawks-cowboys-limit-giants/",
+      "published_at": "2027-01-01T14:26:59Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "news",
+      "impact": "neutral",
+      "score_adjustment": 0,
+      "confidence": 0.88
+    },
+    {
+      "title": "Prisco's Week 17 NFL picks: Jaguars over Commanders, Chiefs edge Chargers",
+      "summary": "Pete Prisco reveals all of his Week 17 picks, including the Cowboys to beat the Giants",
+      "url": "https://www.cbssports.com/nfl/news/pete-priscos-week-17-nfl-picks-odds-predictions/",
+      "published_at": "2027-01-01T13:32:10Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "news",
+      "impact": "neutral",
+      "score_adjustment": 0,
+      "confidence": 0.88
+    },
+    {
+      "title": "Ranking Dolphins' options with No. 1 pick in 2027 NFL Draft: Why Miami should take Jeremiah Smith",
+      "summary": "Will Miami take the best player available, seek a franchise quarterback or package the top pick in a trade?",
+      "url": "https://www.cbssports.com/nfl/news/2027-nfl-draft-ranking-dolphins-options-no-1-pick-jeremiah-smith/",
+      "published_at": "2027-01-01T13:13:31Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "transaction",
+      "impact": "watch",
+      "score_adjustment": 0,
+      "confidence": 0.88
+    },
+    {
+      "title": "NFL odds, picks, predictions: Week 17 parlays for favorites, underdogs includes Chiefs, Panthers",
+      "summary": "SportsLine football expert Mike Tierney gives out his top Week 17 NFL parlays",
+      "url": "https://www.cbssports.com/betting/news/nfl-odds-picks-predictions-week-17-parlays-for-favorites-underdogs-includes-chiefs-panthers/",
+      "published_at": "2027-01-01T13:00:19Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "news",
+      "impact": "neutral",
+      "score_adjustment": 0,
+      "confidence": 0.88
+    },
     {
       "title": "Derrick Henry's electric 'TNF' performance helps Ravens RB rewrite franchise, NFL record books",
       "summary": "The numbers say that Henry stands among the greatest running backs of all time.",
@@ -249,18 +297,6 @@
       "confidence": 0.88
     },
     {
-      "title": "NFL faces first-of-its-kind scheduling conundrum if these Week 17 scenarios play out",
-      "summary": "The NFL definitely doesn't want this to happen entering the final week of the season",
-      "url": "https://www.cbssports.com/nfl/news/nfl-could-settle-entire-playoff-field-before-week-18-for-first-time-ever/",
-      "published_at": "2026-12-31T00:21:25Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "news",
-      "impact": "neutral",
-      "score_adjustment": 0,
-      "confidence": 0.88
-    },
-    {
       "title": "NFL Week 17 injuries: Ravens to be short-handed in secondary vs. Bengals, CeeDee Lamb misses practice",
       "summary": "A rundown of every team's mid-week injury report, and the final injury report for Ravens at Bengals on Thursday night",
       "url": "https://www.cbssports.com/nfl/news/nfl-week-17-injuries-ravens-secondary-vs-bengals-ceedee-lamb/",
@@ -297,70 +333,10 @@
       "confidence": 0.88
     },
     {
-      "title": "Should Jets keep Aaron Glenn in 2027? Pros, cons of sticking with second-year coach",
-      "summary": "New York has won four of five, but is that enough to give Glenn a third year?",
-      "url": "https://www.cbssports.com/nfl/news/should-jets-keep-aaron-glenn-coach-2027-nfl-coaching-carousel/",
-      "published_at": "2026-12-30T20:46:55Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "news",
-      "impact": "neutral",
-      "score_adjustment": 0,
-      "confidence": 0.88
-    },
-    {
       "title": "Packers' Zaire Franklin issued fine for tackle that hurt Bears' Kyle Monangai",
       "summary": "Monangai suffered a sprained MCL on the play some are calling 'dirty'",
       "url": "https://www.cbssports.com/nfl/news/packers-zaire-franklin-issued-fine-tackle-bears-kyle-monangai/",
       "published_at": "2026-12-30T20:33:14Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "news",
-      "impact": "neutral",
-      "score_adjustment": 0,
-      "confidence": 0.88
-    },
-    {
-      "title": "Agent's Take: How 2026 performance bonuses can get Christian Watson, James Cook, others paid",
-      "summary": "With the end of the 2026 season fast approaching, Joel Corry breaks down how some of the league's biggest names can earn themselves an extra payday over the next two weeks",
-      "url": "https://www.cbssports.com/nfl/news/agents-take-2026-performance-bonuses-christian-watson-james-cook-paid/",
-      "published_at": "2026-12-30T20:16:50Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "news",
-      "impact": "neutral",
-      "score_adjustment": 0,
-      "confidence": 0.88
-    },
-    {
-      "title": "Titans' Tony Pollard offers sad response when asked about his favorite memory at Nissan Stadium",
-      "summary": "Tennessee is set to play its final game in its first home this Sunday",
-      "url": "https://www.cbssports.com/nfl/news/titans-tony-pollard-sad-response-favorite-memory-nissan-stadium/",
-      "published_at": "2026-12-30T20:09:37Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "news",
-      "impact": "neutral",
-      "score_adjustment": 0,
-      "confidence": 0.88
-    },
-    {
-      "title": "Predicting full NFL playoff bracket heading into Week 17: Seahawks make improbable postseason run",
-      "summary": "With two weeks remaining in the regular season, our computer model projects all 14 playoff teams, every postseason matchup and the winner of Super Bowl LXI",
-      "url": "https://www.cbssports.com/nfl/news/nfl-playoff-scenarios-predicting-full-playoff-bracket-week-17/",
-      "published_at": "2026-12-30T16:22:22Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "news",
-      "impact": "neutral",
-      "score_adjustment": 0,
-      "confidence": 0.88
-    },
-    {
-      "title": "Aaron the Giant? New York move would give Rodgers the victory lap -- and final spotlight -- he's craved",
-      "summary": "With an NFC East title within reach, stepping in for Big Blue offers the 43-year-old QB a dream playoff stage instead of fading out",
-      "url": "https://www.cbssports.com/nfl/news/aaron-the-giant-new-york-move-would-give-rodgers-victory-lap-hes-craved/",
-      "published_at": "2026-12-30T16:19:52Z",
       "source": "CBS Sports NFL",
       "source_confidence": 0.88,
       "category": "news",
