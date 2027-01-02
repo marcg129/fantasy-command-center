@@ -1,7 +1,7 @@
 {
-  "generated_at": "2027-01-02T06:16:44.636584Z",
+  "generated_at": "2027-01-02T13:53:49.816941Z",
   "lookback_days": 7,
-  "article_count": 27,
+  "article_count": 26,
   "sources": [
     {
       "source": "CBS Sports NFL",
@@ -330,18 +330,6 @@
       "category": "news",
       "impact": "neutral",
       "score_adjustment": 0,
-      "confidence": 0.88
-    },
-    {
-      "title": "Most important NFL Week 17 games: NFC East, AFC wild card battles take center stage",
-      "summary": "The Commanders can put pressure on the injured Giants with a win over the Jaguars on Saturday",
-      "url": "https://www.cbssports.com/nfl/news/most-important-nfl-week-17-games-nfc-east-afc-wild-card/",
-      "published_at": "2026-12-31T12:49:43Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "injury",
-      "impact": "watch",
-      "score_adjustment": -3,
       "confidence": 0.88
     }
   ]
