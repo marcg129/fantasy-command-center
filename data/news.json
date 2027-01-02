@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T23:38:07.589363Z",
+  "generated_at": "2027-01-02T06:16:44.636584Z",
   "lookback_days": 7,
   "article_count": 27,
   "sources": [
@@ -20,6 +20,30 @@
     }
   ],
   "articles": [
+    {
+      "title": "Week 17 injury report: 49ers' Christian McCaffrey ruled out with kidney injury, Rams' Myles Garrett also out",
+      "summary": "Here's a full breakdown of what players are out and who's questionable for the Week 17 slate",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-17-injury-report-inactives-49ers-christian-mccaffrey-myles-garrett/",
+      "published_at": "2027-01-02T02:55:17Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "availability",
+      "impact": "negative",
+      "score_adjustment": -10,
+      "confidence": 0.88
+    },
+    {
+      "title": "Lions' Jack Campbell provides notable update, says he's working to return from neck injury",
+      "summary": "Campbell is two months removed from a scary in-game injury",
+      "url": "https://www.cbssports.com/nfl/news/lions-jack-campbell-neck-injury-update-full-mobility/",
+      "published_at": "2027-01-01T23:22:13Z",
+      "source": "CBS Sports NFL",
+      "source_confidence": 0.88,
+      "category": "injury",
+      "impact": "watch",
+      "score_adjustment": -3,
+      "confidence": 0.88
+    },
     {
       "title": "Giants claim Carson Wentz off waivers: New York adds QB depth behind Jameis Winston",
       "summary": "The Giants chose Wentz over Aaron Rodgers as their depth chart option behind Jameis Winston after injuries to Jaxon Dart, J.J. McCarthy",
@@ -285,18 +309,6 @@
       "confidence": 0.88
     },
     {
-      "title": "In Week 17, it wouldn't shock me if ... Rams keep playoff hopes alive, David Bailey makes history",
-      "summary": "From more playoff jockeying to some standout performances, Week 17 has the chance to surprise us",
-      "url": "https://www.cbssports.com/nfl/news/nfl-week-17-wouldnt-shock-me-rams-playoff-hopes-david-bailey-history/",
-      "published_at": "2026-12-31T14:19:28Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "news",
-      "impact": "neutral",
-      "score_adjustment": 0,
-      "confidence": 0.88
-    },
-    {
       "title": "Giants explored reunion with former starter Daniel Jones after J.J. McCarthy injury, per report",
       "summary": "Jones was elevated to Atlanta's 53-man roster on Wednesday",
       "url": "https://www.cbssports.com/nfl/news/giants-explored-reunion-with-falcons-daniel-jones-j-j-mccarthy-injury/",
@@ -330,18 +342,6 @@
       "category": "injury",
       "impact": "watch",
       "score_adjustment": -3,
-      "confidence": 0.88
-    },
-    {
-      "title": "Week 17 Super Bowl stock report: Chiefs build compelling resume with win over 49ers, Broncos' luck runs out",
-      "summary": "We assess the NFL title race after Week 16 and identify four upcoming games that could reshape the Super Bowl picture",
-      "url": "https://www.cbssports.com/nfl/news/week-17-super-bowl-stock-report-chiefs-over-49ers-broncos-luck-runs-out/",
-      "published_at": "2026-12-31T12:48:57Z",
-      "source": "CBS Sports NFL",
-      "source_confidence": 0.88,
-      "category": "news",
-      "impact": "neutral",
-      "score_adjustment": 0,
       "confidence": 0.88
     }
   ]
